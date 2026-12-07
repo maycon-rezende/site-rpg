@@ -83,7 +83,7 @@ Outras referências de Knull, Yuri e paisagens estão armazenadas em `img-knull/
 - `intro.html` ganhou um portal interativo de entrada com a chamada **“Romper o Véu do Destino”**.
 - A abertura apresenta 12 quadros responsivos de protagonistas, companheiras e casais, com movimento contínuo e cortes distribuídos pela duração real da música.
 - O encontro de todo o elenco foi preservado para o ápice final e recebeu o título provisório **“Guardiões do Destino”**.
-- A música `music/themeinicial.mp3` foi integrada à abertura, com controle acessível para iniciar ou pausar; a animação não depende da confirmação de reprodução do navegador.
+- A música `music/themeinicial.mp3` começa após o clique em “Romper o Véu do Destino”; a intro não exibe controles de pausa.
 - A duração das apresentações é sincronizada automaticamente à duração real da música, mantendo variedade visual mesmo no trecho inicial mais lento.
 - O efeito visual de ruído/estática foi removido completamente da abertura.
 - Nimsay é humana e não possui orelhas élficas. Textos e legendas da página de Knull devem preservar essa característica.
@@ -102,7 +102,7 @@ Outras referências de Knull, Yuri e paisagens estão armazenadas em `img-knull/
 ## Nova navegação entre realidades
 
 - `intro.html` contém a abertura cinematográfica em formato de trailer. No encerramento da música ou ao pular a sequência, a composição final apresenta o botão **“Entrar no site”**, que abre `index.html`.
-- `index.html` é a página inicial do Nexo dos Mundos. Ela reúne os cinco portais, a galeria de personagens e um botão para assistir à introdução novamente.
+- `index.html` é a página inicial do Nexo dos Mundos. Ela reúne os cinco portais, a galeria de personagens.
 - A intro não exibe mais a escolha de mundos. Essa navegação fica na página inicial; cada portal abre a página de ambiente correspondente antes da ficha de personagem.
 - `arquivo.html` preserva a versão anterior da página inicial e continua acessível sem redirecionamento automático.
 - Os mundos abrem primeiro páginas próprias (`mundo-jujutsu.html`, `mundo-terra-media.html`, `mundo-shinobi.html`, `mundo-ordem.html` e `mundo-multiverso.html`). Nelas, o visitante conhece o clima daquela realidade e segue para a ficha completa.

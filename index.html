@@ -334,10 +334,6 @@
   header.world-nexus{min-height:100svh;height:auto;padding:clamp(5rem,9vh,8rem) clamp(1rem,4vw,4rem) clamp(3rem,7vh,5rem);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;isolation:isolate;background:radial-gradient(circle at 50% 24%,rgba(71,139,205,.18),transparent 27%),radial-gradient(circle at 15% 70%,rgba(62,224,160,.09),transparent 28%),radial-gradient(circle at 85% 70%,rgba(202,69,78,.09),transparent 28%),linear-gradient(180deg,#030608 0%,#07100f 55%,#020404 100%)}
   header.world-nexus::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 49.8%,rgba(134,205,255,.1) 50%,transparent 50.2%);pointer-events:none}
   .nexus-intro{text-align:center;position:relative;z-index:2;margin-bottom:clamp(1.6rem,4vh,3rem)}
-  .nexus-intro-cta{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;margin-top:1.1rem;padding:.8rem 1.2rem;border:1px solid rgba(118,216,255,.58);background:rgba(8,18,25,.68);color:#dff4ff;text-decoration:none;font:500 .65rem 'JetBrains Mono',monospace;letter-spacing:.13em;text-transform:uppercase;box-shadow:0 0 1.6rem rgba(73,170,255,.12);transition:background .25s,border-color .25s,box-shadow .25s,transform .25s}
-.nexus-intro-cta:hover{background:rgba(18,43,59,.88);border-color:#a7e2ff;box-shadow:0 0 2rem rgba(73,170,255,.27);transform:translateY(-2px)}
-.nexus-intro-cta:focus-visible{outline:2px solid #a7e2ff;outline-offset:4px}
-@media(prefers-reduced-motion:reduce){.nexus-intro-cta{transition:none}.nexus-intro-cta:hover{transform:none}}
 
   .nexus-kicker{display:block;color:#76d8ff;font:600 clamp(.56rem,.8vw,.72rem)/1.2 'JetBrains Mono',monospace;letter-spacing:.38em;text-transform:uppercase;margin-bottom:.8rem}
   .nexus-title{margin:0;color:#eff8ff;font-family:'Cormorant Garamond',serif;font-size:clamp(3.7rem,8.5vw,8.4rem);font-weight:600;line-height:.72;letter-spacing:-.055em;text-transform:uppercase;text-shadow:0 0 30px rgba(83,171,255,.2);white-space:nowrap}
@@ -367,7 +363,7 @@
 <div class="magic-glow"></div>
 <div class="wrap">
   <header class="world-nexus">
-    <div class="nexus-intro"><span class="nexus-kicker">Arquivo dos Destinos · Nexo Central</span><h1 class="nexus-title" aria-label="Guardiões do Destino"><span>Guardiões</span><span>do</span><span>Destino</span></h1><p>Cinco realidades aguardam além do véu. Escolha o mundo onde sua aventura começa.</p><a class="nexus-intro-cta" href="intro.html"><span aria-hidden="true">◇</span><span>Assistir à introdução</span><span aria-hidden="true">→</span></a></div>
+    <div class="nexus-intro"><span class="nexus-kicker">Arquivo dos Destinos · Nexo Central</span><h1 class="nexus-title" aria-label="Guardiões do Destino"><span>Guardiões</span><span>do</span><span>Destino</span></h1><p>Cinco realidades aguardam além do véu. Escolha o mundo onde sua aventura começa.</p></div>
     <nav class="world-grid" aria-label="Escolha uma realidade para explorar">
       <a class="world-portal" href="mundo-jujutsu.html" style="--world:#66e2b5;--world-image:url('img-connor/connor-supremo.png');--world-position:center top"><span class="world-number">Realidade 01</span><div class="world-copy"><small>Universo Jujutsu</small><h2>Mundo Kaizen</h2><p>Connor e os jovens convocados para a missão</p><span class="world-enter">Atravessar portal →</span></div></a>
       <a class="world-portal" href="mundo-terra-media.html" style="--world:#e8c978;--world-image:url('img-noada/noada-e-eira-montanhas.png');--world-position:center top"><span class="world-number">Realidade 02</span><div class="world-copy"><small>Terra-média &amp; Valinor</small><h2>O Juramento Élfico</h2><p>Noada e Eira Elenwë</p><span class="world-enter">Atravessar portal →</span></div></a>
