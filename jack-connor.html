@@ -242,7 +242,21 @@
     padding:0.4rem 0.8rem;
   }
   #navlinks{ display:flex; }
-  .navtoggle{ display:none; }
+  .navtoggle{
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:.4rem .65rem;
+    border:1px solid var(--line);
+    background:transparent;
+    color:var(--ink-muted);
+    font-family:'JetBrains Mono', monospace;
+    font-size:.68rem;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    cursor:pointer;
+  }
+  .navtoggle:hover,.navtoggle:focus-visible{ color:var(--emerald-glow); border-color:var(--emerald-glow); }
 
   /* ---------- Hero ---------- */
   .hero{
@@ -1139,7 +1153,14 @@
   img,canvas,svg,video{ max-width:100%; }
   .conjuration-runes,.rift-label,.hero-text,.companion-text,.gallery-caption,.conjured-vision figcaption{ overflow-wrap:anywhere; }
   @media (max-width:860px){
-    nav ul{ display:none!important; }
+    nav{ display:grid; grid-template-columns:minmax(0,1fr) auto auto; }
+    nav .brand{ grid-column:1; grid-row:1; max-width:100%; }
+    nav .navtoggle{ grid-column:2; grid-row:1; }
+    html.nav-menu-ready nav .navtoggle{ display:inline-flex; }
+    nav .back{ grid-column:3; grid-row:1; padding:.4rem .6rem; white-space:nowrap; }
+    nav #navlinks{ grid-column:1 / -1; grid-row:2; flex-direction:column; align-items:flex-start; max-width:100%; overflow:visible; margin:0; padding:.75rem 0 0; gap:.75rem; }
+    nav #navlinks.is-open{ display:flex!important; }
+    html.nav-menu-ready nav #navlinks:not(.is-open){ display:none!important; }
     nav{ padding:.85rem 1rem; gap:.75rem; }
     nav .brand{ max-width:70%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
     .hero{ width:100vw; max-width:100%; padding-left:1rem!important; padding-right:1rem!important; }
@@ -1159,6 +1180,7 @@
   <a class="brand" href="index.html">Arquivo dos Destinos<span> · Jack Connor</span></a>
   <ul id="navlinks">
     <li><a href="#origem">Origem</a></li>
+    <li><a href="#kaizen">Mundo Kaizen</a></li>
     <li><a href="#olhos">Olhos do Destino</a></li>
     <li><a href="#grimorio">Grimório</a></li>
     <li><a href="#habilidades">Habilidades</a></li>
@@ -1167,6 +1189,7 @@
     <li><a href="#protocolo">Protocolo Connor</a></li>
     <li><a href="#escarlate">Feiticeira Escarlate</a></li>
   </ul>
+  <button class="navtoggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navlinks">Seções</button>
   <a class="back" href="index.html">← Arquivo</a>
 </nav>
 
@@ -1257,6 +1280,24 @@
         <span class="value">Feiticeira Escarlate</span>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- CONTEXTO DO MUNDO KAIZEN -->
+<section id="kaizen">
+  <div class="section-head">
+    <span class="eyebrow">Contexto da missão · Universo Jujutsu</span>
+    <h2>O Chamado de Kaizen</h2>
+    <p>
+      Após a morte de Satoru Gojo por Sukuna, os feiticeiros passaram a ser
+      malvistos e quase desapareceram. A escola de Jujutsu já não existia; em
+      teoria, eles viviam na clandestinidade.
+    </p>
+    <p>
+      Ainda assim, a escola convocou Dr. Connor para comparecer. Na missão
+      seguinte, ele foi enviado com Xande, Ademar, Eros — um dos Sete Pecados
+      Capitais — e Dante.
+    </p>
   </div>
 </section>
 
@@ -2286,6 +2327,37 @@ function tick(){
   requestAnimationFrame(tick);
 }
 tick();
+const navToggle = document.querySelector('#navToggle');
+const navLinks = document.querySelector('#navlinks');
+
+if (navToggle && navLinks) {
+  const closeNavigation = () => {
+    navToggle.setAttribute('aria-expanded', 'false');
+    navLinks.classList.remove('is-open');
+  };
+
+  navToggle.addEventListener('click', () => {
+    const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!isExpanded));
+    navLinks.classList.toggle('is-open', !isExpanded);
+  });
+
+  navLinks.addEventListener('click', (event) => {
+    if (event.target.closest('a')) closeNavigation();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+      closeNavigation();
+      navToggle.focus();
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 860) closeNavigation();
+  });
+  document.documentElement.classList.add('nav-menu-ready');
+}
 </script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # Resumo do Projeto — Arquivo dos Destinos
 
-Atualizado em 14 de agosto de 2026.
+Atualizado em 7 de dezembro de 2026.
 
 ## Visão geral
 
@@ -8,8 +8,9 @@ Site temático de RPG em HTML, CSS e JavaScript que reúne tomos narrativos de p
 
 ## Páginas existentes
 
-- `index.html`: Arquivo dos Destinos e navegação principal.
-- `intro.html`: portal e abertura cinematográfica dos Guardiões do Destino.
+- `index.html`: página inicial do Nexo dos Mundos, com os cinco portais e a galeria de personagens.
+- `intro.html`: trailer cinematográfico; ao terminar ou ser pulado, oferece “Entrar no site” e leva a `index.html`.
+- `arquivo.html`: versão anterior da página inicial, preservada como arquivo.
 - `jack-connor.html`: Dr. Jack Connor.
 - `noada.html`: Noada e Eira Elenwë.
 - `alucard.html`: Kurosaki Alucard.
@@ -100,17 +101,25 @@ Outras referências de Knull, Yuri e paisagens estão armazenadas em `img-knull/
 
 ## Nova navegação entre realidades
 
-- A abertura cinematográfica passou a ser a própria página inicial (`index.html`). A tela anterior foi preservada em `arquivo.html`.
-- No encerramento da música, uma ruptura cósmica revela cinco blocos: **Mundo Kaizen**, **Terra-média**, **Mundo Shinobi**, **Ordem Paranormal** e **Todas as Realidades**.
-- Cada bloco abre primeiro uma página-ambiente própria (`mundo-jujutsu.html`, `mundo-terra-media.html`, `mundo-shinobi.html`, `mundo-ordem.html` e `mundo-multiverso.html`). Nela, o visitante conhece o clima daquela realidade e clica na dupla para chegar à ficha completa.
-- As páginas intermediárias compartilham uma base responsiva, mas possuem cenários, cores, símbolos, textos e efeitos próprios. O mundo de Connor utiliza um portal arcano; Terra-média possui linguagem élfica; a Ordem tem contaminação sobrenatural; o mundo shinobi remete aos dōjutsus; e Knull ocupa um multiverso sem fronteiras.
-- O núcleo de Noada e Eira passou a usar o novo conjunto realista: `eira1.png` no retrato individual, `lovers.png` no quadro romântico, `montanha.png` na jornada e no portal da Terra-média, e `caça.png` nas cenas de ação do casal.
-- O encerramento pós-trailer deixou de ser uma grade estática e tornou-se um **seletor vivo de realidades**. Um portal cresce enquanto os outros permanecem como faixas laterais; ao trocar a seleção, mudam cenário, cor, partículas, protagonistas e texto narrativo.
-- Os cinco portais podem ser selecionados por mouse, toque, foco de teclado ou setas direcionais. No celular, formam uma faixa horizontal com encaixe automático e gesto de deslizar.
+- `intro.html` contém a abertura cinematográfica em formato de trailer. No encerramento da música ou ao pular a sequência, a composição final apresenta o botão **“Entrar no site”**, que abre `index.html`.
+- `index.html` é a página inicial do Nexo dos Mundos. Ela reúne os cinco portais, a galeria de personagens e um botão para assistir à introdução novamente.
+- A intro não exibe mais a escolha de mundos. Essa navegação fica na página inicial; cada portal abre a página de ambiente correspondente antes da ficha de personagem.
+- `arquivo.html` preserva a versão anterior da página inicial e continua acessível sem redirecionamento automático.
+- Os mundos abrem primeiro páginas próprias (`mundo-jujutsu.html`, `mundo-terra-media.html`, `mundo-shinobi.html`, `mundo-ordem.html` e `mundo-multiverso.html`). Nelas, o visitante conhece o clima daquela realidade e segue para a ficha completa.
+- As páginas intermediárias compartilham uma base responsiva, mas possuem cenários, cores, símbolos, textos e efeitos próprios. O Mundo Kaizen utiliza um portal arcano; Terra-média possui linguagem élfica; a Ordem tem contaminação sobrenatural; o mundo shinobi remete aos dōjutsus; e Knull ocupa um multiverso sem fronteiras.
+- O núcleo de Noada e Eira usa o conjunto realista: `eira1.png` no retrato individual, `lovers.png` no quadro romântico, `montanha.png` na jornada e no portal da Terra-média, e `caça.png` nas cenas de ação do casal.
 - Cada universo possui atmosfera própria em CSS: círculos arcanos no Mundo Kaizen, partículas orgânicas na Terra-média, anéis oculares no Mundo Shinobi, fissuras paranormais na Ordem e poeira cósmica no multiverso de Knull.
 - No portal intermediário do **Mundo Kaizen**, `img-connor/conoor.png` é exibida integralmente sobre uma segunda camada da mesma arte que preenche o fundo. Isso evita o corte de Connor em telas largas e mantém a composição adaptada no celular.
-- O Mundo Kaizen possui uma camada de energia amaldiçoada verde e negra com pulsos, filamentos ascendentes e reação luminosa no cartão. Em dispositivos com mouse, o cursor assume a forma de um selo mágico animado e deixa um rastro breve de partículas; toque e movimento reduzido recebem versões simplificadas.
-- Ao atravessar um portal, uma transição colorida cobre a tela antes da navegação. As imagens dos cinco destinos são pré-carregadas para reduzir atrasos durante a troca.
+- O Mundo Kaizen possui energia amaldiçoada verde e negra com pulsos, filamentos ascendentes e reação luminosa no cartão. Em dispositivos com mouse, o cursor assume a forma de um selo mágico animado e deixa um rastro breve; toque e movimento reduzido recebem versões simplificadas.
+- Com a preferência por movimento reduzido, o portal do Mundo Kaizen permanece estático, as runas do cursor não giram e o cartão de personagens não amplia.
+## Universo Jujutsu — Mundo Kaizen
+
+- A história se passa após a morte de Satoru Gojo por Sukuna. Os feiticeiros passaram a ser malvistos e quase não existiam; teoricamente, viviam na clandestinidade. A escola de Jujutsu já não existia.
+- Nesse cenário, a escola convocou Dr. Connor para comparecer, e ele foi enviado a uma missão com os jovens Xande, Ademar, Eros (um dos Sete Pecados Capitais) e Dante.
+- Os próximos eventos da missão serão acrescentados conforme o autor enviar o restante do contexto.
+- A página intermediária do Mundo Kaizen foi reestruturada em blocos legíveis e agora apresenta esse contexto. O cursor nativo só é ocultado depois que o cursor personalizado começa a funcionar.
+- A ficha de Dr. Connor ganhou a seção “O Chamado de Kaizen”, separada da origem pessoal do personagem.
+- O menu de seções do Connor abre em telas até 860 px, com suporte a teclado e estado ARIA; sem JavaScript, os links permanecem visíveis.
 
 ## Acervo de Nimsay
 
