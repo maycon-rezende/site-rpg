@@ -1,6 +1,6 @@
 # Resumo do Projeto — Arquivo dos Destinos
 
-Atualizado em 7 de dezembro de 2026.
+Atualizado em 8 de dezembro de 2026.
 
 ## Visão geral
 
@@ -120,6 +120,22 @@ Outras referências de Knull, Yuri e paisagens estão armazenadas em `img-knull/
 - A página intermediária do Mundo Kaizen foi reestruturada em blocos legíveis e agora apresenta esse contexto. O cursor nativo só é ocultado depois que o cursor personalizado começa a funcionar.
 - A ficha de Dr. Connor ganhou a seção “O Chamado de Kaizen”, separada da origem pessoal do personagem.
 - O menu de seções do Connor abre em telas até 860 px, com suporte a teclado e estado ARIA; sem JavaScript, os links permanecem visíveis.
+
+
+## Universo Jujutsu — Mundo Kaizen
+
+- A história se passa após a morte de Satoru Gojo por Sukuna. Os feiticeiros passaram a ser malvistos e quase não existiam; teoricamente, viviam na clandestinidade. A escola de Jujutsu já não existia.
+- Nesse cenário, a escola convocou Dr. Connor para comparecer, e ele foi enviado a uma missão com os jovens Xande, Ademar, Eroz (um dos Sete Pecados Capitais) e Dante.
+- Os próximos eventos da missão serão acrescentados conforme o autor enviar o restante do contexto.
+- A página intermediária do Mundo Kaizen foi reestruturada em blocos legíveis e agora apresenta esse contexto. O cursor nativo só é ocultado depois que o cursor personalizado começa a funcionar.
+
+### Os Sete Pecados Capitais
+
+- A página `sete-pecados.html` apresenta Eroz como consciência principal de um cadáver amaldiçoado artificial, com seis outros núcleos subordinados: Pride (Orgulho), Caim (Inveja), Rath (Ira), Bevignate (Preguiça), Paimon (Ganância) e Nosferatu (Gula).
+- A grafia confirmada pelo autor é **Eroz**, como consta no documento enviado.
+- Cada núcleo tem retrato, origem, técnica e expansão de domínio em um dossiê expansível. A seção final registra os principais vínculos entre as consciências.
+- Os sete retratos extraídos do RTF estão em `img-7-pecados/`.
+- O portal `mundo-jujutsu.html` aponta para o novo arquivo dos Sete Pecados.
 
 ## Acervo de Nimsay
 
