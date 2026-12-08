@@ -116,15 +116,15 @@ Outras referências de Knull, Yuri e paisagens estão armazenadas em `img-knull/
 
 - A página `mundo-jujutsu.html` apresenta primeiro uma introdução e sinopse do anime: maldições surgem de emoções negativas, feiticeiros as exorcizam, e Yuji Itadori se torna receptáculo de Sukuna.
 - Depois, separa a continuidade original do RPG: após a morte de Satoru Gojo por Sukuna, feiticeiros passam a ser malvistos e agem clandestinamente; a escola de Jujutsu deixou de funcionar, mas seus remanescentes convocam Dr. Connor para uma missão. O Jogo do Abate se aproxima na cronologia da campanha.
-- O elenco em destaque tem oito cartões: Dr. Connor e os sete núcleos dos Sete Pecados Capitais (Eroz, Pride, Caim, Rath, Bevignate, Paimon e Nosferatu). Cada cartão leva à ficha ou ao dossiê do personagem.
+- O elenco em destaque tem dois cartões: Dr. Connor e Eroz, mostrado como a forma mais usada pelos Sete Pecados. O cartão de Eroz inclui miniaturas dos outros seis núcleos para apresentar o grupo sem lotar a página de retratos grandes.
 - Ademar, Xande e Dante fazem parte do contexto da missão, mas aguardam as descrições e imagens do autor antes de receberem cartões de personagem.
-- Os links para os Sete Pecados abrem a página `sete-pecados.html` no perfil correspondente e expandem o dossiê selecionado.
+- O cartão de Eroz abre `sete-pecados.html` na navegação das consciências e no início de seu dossiê; o menu acompanha a página e os outros perfis abrem o dossiê correspondente.
 - A página usa um selo visual original em CSS, layout responsivo e respeita a preferência de movimento reduzido.
-- A ficha de Dr. Connor mantém a seção “O Chamado de Kaizen”, separada da origem pessoal do personagem. O menu de seções do Connor abre em telas até 860 px, com suporte a teclado e estado ARIA; sem JavaScript, os links permanecem visíveis.
+- A ficha de Dr. Connor mantém a seção “O Chamado de Kaizen”, separada da origem pessoal do personagem. O menu recolhível aparece em telas até 1100 px, fecha ao escolher uma seção ou clicar fora e responde a Escape; sem JavaScript, os links permanecem visíveis. Os destinos internos respeitam o espaço da barra fixa.
 
 ### Os Sete Pecados Capitais
 
-- A página `sete-pecados.html` apresenta Eroz como consciência principal de um cadáver amaldiçoado artificial, com seis outros núcleos subordinados: Pride (Orgulho), Caim (Inveja), Rath (Ira), Bevignate (Preguiça), Paimon (Ganância) e Nosferatu (Gula).
+- A página `sete-pecados.html` apresenta Eroz como consciência principal de um cadáver amaldiçoado artificial, com seis outros núcleos subordinados: Pride (Orgulho), Caim (Inveja), Rath (Ira), Bevignate (Preguiça), Paimon (Ganância) e Nosferatu (Gula). O menu fixo com os sete retratos leva a cada núcleo e expande o dossiê escolhido.
 - A grafia confirmada pelo autor é **Eroz**, como consta no documento enviado.
 - Cada núcleo tem retrato, origem, técnica e expansão de domínio em um dossiê expansível. A seção final registra os principais vínculos entre as consciências.
 - Os sete retratos extraídos do RTF estão em `img-7-pecados/`.

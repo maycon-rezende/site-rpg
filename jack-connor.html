@@ -257,6 +257,8 @@
     cursor:pointer;
   }
   .navtoggle:hover,.navtoggle:focus-visible{ color:var(--emerald-glow); border-color:var(--emerald-glow); }
+  .navtoggle:focus-visible{ outline:2px solid var(--gold-bright); outline-offset:3px; }
+  section[id]{ scroll-margin-top:6.5rem; }
 
   /* ---------- Hero ---------- */
   .hero{
@@ -1091,7 +1093,6 @@
   footer a{ color:var(--gold); text-decoration:none; }
 
   @media (max-width: 860px){
-    nav ul{ display:none; }
     .hero-inner{ grid-template-columns:1fr; text-align:center; }
     .hero-text p.lede, .hero-quote{ margin-left:auto; margin-right:auto; }
     .portrait-frame{ order:-1; max-width:280px; margin:0 auto; }
@@ -1152,7 +1153,7 @@
   section,.hero,.hero-inner,.wrap,.section-head,.companion,.companion-text,.path-track,.spell-grid,.combo-grid,.role-row{ min-width:0; width:100%; }
   img,canvas,svg,video{ max-width:100%; }
   .conjuration-runes,.rift-label,.hero-text,.companion-text,.gallery-caption,.conjured-vision figcaption{ overflow-wrap:anywhere; }
-  @media (max-width:860px){
+  @media (max-width:1100px){
     nav{ display:grid; grid-template-columns:minmax(0,1fr) auto auto; }
     nav .brand{ grid-column:1; grid-row:1; max-width:100%; }
     nav .navtoggle{ grid-column:2; grid-row:1; }
@@ -1189,9 +1190,45 @@
     <li><a href="#protocolo">Protocolo Connor</a></li>
     <li><a href="#escarlate">Feiticeira Escarlate</a></li>
   </ul>
-  <button class="navtoggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navlinks">Seções</button>
+  <button class="navtoggle" id="navToggle" type="button" aria-label="Abrir menu de seções" aria-expanded="false" aria-controls="navlinks">Seções <span class="navtoggle-icon" aria-hidden="true">☰</span></button>
   <a class="back" href="index.html">← Arquivo</a>
 </nav>
+<script>
+  const navToggle = document.querySelector('#navToggle');
+  const navLinks = document.querySelector('#navlinks');
+  const profileNav = navToggle?.closest('nav');
+
+  if (navToggle && navLinks && profileNav) {
+    const setNavigationOpen = (isOpen) => {
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+      navToggle.setAttribute('aria-label', isOpen ? 'Fechar menu de seções' : 'Abrir menu de seções');
+      navToggle.querySelector('.navtoggle-icon').textContent = isOpen ? '×' : '☰';
+      navLinks.classList.toggle('is-open', isOpen);
+    };
+
+    navToggle.addEventListener('click', () => {
+      setNavigationOpen(navToggle.getAttribute('aria-expanded') !== 'true');
+    });
+    navLinks.addEventListener('click', (event) => {
+      if (event.target.closest('a')) setNavigationOpen(false);
+    });
+    document.addEventListener('pointerdown', (event) => {
+      if (navToggle.getAttribute('aria-expanded') === 'true' && !profileNav.contains(event.target)) {
+        setNavigationOpen(false);
+      }
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+        setNavigationOpen(false);
+        navToggle.focus();
+      }
+    });
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 1100) setNavigationOpen(false);
+    });
+    document.documentElement.classList.add('nav-menu-ready');
+  }
+</script>
 
 <!-- HERO -->
 <section class="hero" style="padding-top:0; padding-bottom:0; border-top:none;">
@@ -2327,37 +2364,6 @@ function tick(){
   requestAnimationFrame(tick);
 }
 tick();
-const navToggle = document.querySelector('#navToggle');
-const navLinks = document.querySelector('#navlinks');
-
-if (navToggle && navLinks) {
-  const closeNavigation = () => {
-    navToggle.setAttribute('aria-expanded', 'false');
-    navLinks.classList.remove('is-open');
-  };
-
-  navToggle.addEventListener('click', () => {
-    const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
-    navToggle.setAttribute('aria-expanded', String(!isExpanded));
-    navLinks.classList.toggle('is-open', !isExpanded);
-  });
-
-  navLinks.addEventListener('click', (event) => {
-    if (event.target.closest('a')) closeNavigation();
-  });
-
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
-      closeNavigation();
-      navToggle.focus();
-    }
-  });
-
-  window.addEventListener('resize', () => {
-    if (window.innerWidth > 860) closeNavigation();
-  });
-  document.documentElement.classList.add('nav-menu-ready');
-}
 </script>
 </body>
 </html>

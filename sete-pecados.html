@@ -46,7 +46,23 @@
         <span class="hero-seal" aria-hidden="true">七</span>
       </section>
 
-      <section class="core-section" id="eroz" aria-labelledby="eroz-title">
+      <nav class="sin-menu" id="eroz" aria-label="Menu das consciências dos Sete Pecados Capitais">
+        <div class="sin-menu-heading">
+          <p class="eyebrow">Núcleo de Eroz</p>
+          <h2>Escolha uma <em>consciência</em></h2>
+        </div>
+        <div class="sin-menu-list">
+          <a href="#eroz"><img src="img-7-pecados/eroz.png" alt=""><span>Eroz<small>Luxúria</small></span></a>
+          <a href="#pride"><img src="img-7-pecados/pride.png" alt=""><span>Pride<small>Orgulho</small></span></a>
+          <a href="#caim"><img src="img-7-pecados/caim.png" alt=""><span>Caim<small>Inveja</small></span></a>
+          <a href="#rath"><img src="img-7-pecados/rath.png" alt=""><span>Rath<small>Ira</small></span></a>
+          <a href="#bevignate"><img src="img-7-pecados/bevignate.png" alt=""><span>Bevignate<small>Preguiça</small></span></a>
+          <a href="#paimon"><img src="img-7-pecados/paimon.png" alt=""><span>Paimon<small>Ganância</small></span></a>
+          <a href="#nosferatu"><img src="img-7-pecados/nosferatu.png" alt=""><span>Nosferatu<small>Gula</small></span></a>
+        </div>
+      </nav>
+
+      <section class="core-section" aria-labelledby="eroz-title">
         <div class="section-kicker"><span>01 / O hospedeiro</span><i></i><span>Consciência principal</span></div>
         <div class="core-card">
           <div class="core-heading">
@@ -208,11 +224,32 @@
       <a href="index.html">Ir ao Nexo Central ↗</a>
     </footer>
     <script>
-      const linkedCharacter = window.location.hash
-        ? document.getElementById(window.location.hash.slice(1))
-        : null;
-      const linkedDossier = linkedCharacter?.querySelector("details");
-      linkedDossier?.setAttribute("open", "");
+      const openLinkedDossier = () => {
+        const characterId = window.location.hash.slice(1);
+        const character = characterId ? document.getElementById(characterId) : null;
+        const dossier = character?.querySelector("details");
+        if (dossier) dossier.open = true;
+      };
+
+      const setActiveSinLink = (activeHash = window.location.hash || "#eroz") => {
+        document.querySelectorAll(".sin-menu a").forEach((link) => {
+          if (link.hash === activeHash) link.setAttribute("aria-current", "location");
+          else link.removeAttribute("aria-current");
+        });
+      };
+
+      openLinkedDossier();
+      setActiveSinLink();
+      window.addEventListener("hashchange", () => {
+        openLinkedDossier();
+        setActiveSinLink();
+      });
+      document.querySelectorAll(".sin-menu a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.getElementById(link.hash.slice(1))?.querySelector("details")?.setAttribute("open", "");
+          setActiveSinLink(link.hash);
+        });
+      });
     </script>
   </body>
 </html>
