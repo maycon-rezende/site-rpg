@@ -116,7 +116,7 @@ Outras referências de Knull, Yuri e paisagens estão armazenadas em `img-knull/
 
 - A página `mundo-jujutsu.html` apresenta primeiro uma introdução e sinopse do anime: maldições surgem de emoções negativas, feiticeiros as exorcizam, e Yuji Itadori se torna receptáculo de Sukuna.
 - Depois, separa a continuidade original do RPG: após a morte de Satoru Gojo por Sukuna, feiticeiros passam a ser malvistos e agem clandestinamente; a escola de Jujutsu deixou de funcionar, mas seus remanescentes convocam Dr. Connor para uma missão. O Jogo do Abate se aproxima na cronologia da campanha.
-- O elenco em destaque tem dois cartões: Dr. Connor e Eroz, mostrado como a forma mais usada pelos Sete Pecados. O cartão de Eroz inclui miniaturas dos outros seis núcleos para apresentar o grupo sem lotar a página de retratos grandes.
+- O elenco em destaque tem dois cartões: Dr. Connor e Eroz, a forma mais usada dos Sete Pecados. Os sete dividem um único corpo e se revezam em seu controle; o cartão de Eroz mostra as outras seis consciências em miniatura.
 - Ademar, Xande e Dante fazem parte do contexto da missão, mas aguardam as descrições e imagens do autor antes de receberem cartões de personagem.
 - O cartão de Eroz abre `sete-pecados.html` na navegação das consciências e no início de seu dossiê; o menu acompanha a página e os outros perfis abrem o dossiê correspondente.
 - A página usa um selo visual original em CSS, layout responsivo e respeita a preferência de movimento reduzido.
