@@ -8,8 +8,8 @@ Site temático de RPG em HTML, CSS e JavaScript que reúne tomos narrativos de p
 
 ## Páginas existentes
 
-- `index.html`: página inicial do Nexo dos Mundos, com os cinco portais e a galeria de personagens.
-- `intro.html`: trailer cinematográfico; ao terminar ou ser pulado, oferece “Entrar no site” e leva a `index.html`.
+- `index.html`: página inicial do Nexo dos Mundos, com os cinco portais e a galeria; na primeira visita, encaminha para `intro.html`.
+- `intro.html`: trailer cinematográfico; ao terminar ou ser pulado, “Entrar no site” libera a página inicial em `index.html`.
 - `arquivo.html`: versão anterior da página inicial, preservada como arquivo.
 - `jack-connor.html`: Dr. Jack Connor.
 - `noada.html`: Noada e Eira Elenwë.
@@ -101,7 +101,7 @@ Outras referências de Knull, Yuri e paisagens estão armazenadas em `img-knull/
 
 ## Nova navegação entre realidades
 
-- `intro.html` contém a abertura cinematográfica em formato de trailer. No encerramento da música ou ao pular a sequência, a composição final apresenta o botão **“Entrar no site”**, que abre `index.html`.
+- O endereço principal abre `index.html`, que encaminha a primeira visita para `intro.html`. No encerramento da música ou ao pular o trailer, **“Entrar no site”** marca a introdução como concluída e libera a página inicial.
 - `index.html` é a página inicial do Nexo dos Mundos. Ela reúne os cinco portais, a galeria de personagens.
 - A intro não exibe mais a escolha de mundos. Essa navegação fica na página inicial; cada portal abre a página de ambiente correspondente antes da ficha de personagem.
 - `arquivo.html` preserva a versão anterior da página inicial e continua acessível sem redirecionamento automático.
