@@ -1,0 +1,149 @@
+.realm.jujutsu.kaizen-page {
+  display: block;
+  min-height: 100vh;
+  padding: 6.5rem clamp(1rem, 5vw, 5rem) 2rem;
+  background-color: #030608;
+  background-image:
+    radial-gradient(ellipse at 83% 10%, rgba(57, 190, 130, .16), transparent 34rem),
+    radial-gradient(ellipse at 6% 54%, rgba(161, 80, 38, .11), transparent 29rem),
+    linear-gradient(180deg, #030608 0%, #07090a 55%, #080709 100%);
+  background-attachment: scroll;
+}
+
+.kaizen-page .cursed-energy { opacity: .45; }
+.kaizen-shell { position: relative; z-index: 2; width: min(1240px, 100%); margin-inline: auto; }
+.kaizen-page .back { z-index: 12; }
+.kaizen-page .gate-ring { opacity: .13; }
+
+.kaizen-overline, .kaizen-edition, .kaizen-kicker, .kaizen-section-label,
+.kaizen-facts, .emblem-caption, .emblem-index, .roster-card-index,
+.roster-card-copy small, .roster-card-copy b, .kaizen-footer {
+  font-family: 'JetBrains Mono', Consolas, monospace;
+  text-transform: uppercase;
+}
+
+.kaizen-overline { display: flex; margin: 0 0 1.8rem; align-items: center; gap: .7rem; color: #8de7bd; font-size: .62rem; letter-spacing: .24em; }
+.kaizen-overline span { width: 7px; height: 7px; border-radius: 50%; background: #74e8ae; box-shadow: 0 0 14px #74e8ae; }
+.kaizen-hero { position: relative; padding: 1rem 0 2rem; border-bottom: 1px solid rgba(207, 218, 207, .17); }
+.kaizen-hero-grid { display: grid; min-height: min(66vh, 650px); grid-template-columns: 1.03fr .97fr; align-items: center; gap: 7%; }
+.kaizen-hero-copy { position: relative; z-index: 1; max-width: 640px; }
+.kaizen-edition { margin: 0 0 1rem; color: #d7b66c; font-size: .6rem; letter-spacing: .18em; }
+.kaizen-hero h1 { margin: 0; color: #f4efe7; font-size: clamp(3.65rem, 8vw, 6.4rem); font-weight: 600; letter-spacing: -.065em; line-height: .78; text-shadow: 0 0 42px rgba(73, 232, 155, .13); }
+.kaizen-hero h1 em { display: inline-block; margin-top: .15em; color: #72e1b0; font-size: .76em; font-style: normal; letter-spacing: .12em; }
+.kaizen-hero-text { max-width: 38rem; margin: 1.8rem 0 1.5rem; color: #c5cbc5; font: italic 500 clamp(1.1rem, 1.7vw, 1.35rem)/1.6 'Cormorant Garamond', Georgia, serif; }
+.kaizen-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+.kaizen-button { display: inline-flex; min-height: 46px; padding: 0 1rem; align-items: center; gap: 1.2rem; border: 1px solid rgba(111, 230, 174, .62); color: #e7f7ed; background: rgba(20, 84, 59, .24); font: 500 .58rem/1.4 'JetBrains Mono', Consolas, monospace; letter-spacing: .1em; text-decoration: none; text-transform: uppercase; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+.kaizen-button:hover { border-color: #a0f1c5; background: rgba(37, 134, 89, .34); transform: translateY(-2px); }
+.kaizen-button span, .kaizen-text-link span { color: #d7b66c; font-size: .9rem; }
+.kaizen-text-link { color: #c2c8c2; font: 500 .57rem/1.4 'JetBrains Mono', Consolas, monospace; letter-spacing: .1em; text-decoration: none; text-transform: uppercase; }
+.kaizen-text-link:hover { color: #fff; }
+
+.kaizen-hero-emblem { position: relative; display: grid; width: min(100%, 495px); aspect-ratio: 1; margin-inline: auto 0; overflow: hidden; border: 1px solid rgba(114, 225, 176, .28); background: radial-gradient(circle, rgba(64, 175, 125, .15), rgba(3, 7, 8, .22) 55%, rgba(3, 6, 8, .8) 75%); place-items: center; }
+.kaizen-hero-emblem::before, .kaizen-hero-emblem::after { position: absolute; inset: 10%; border: 1px solid rgba(114, 225, 176, .26); border-radius: 50%; content: ''; box-shadow: 0 0 55px rgba(63, 220, 148, .08), inset 0 0 45px rgba(63, 220, 148, .07); }
+.kaizen-hero-emblem::after { inset: 23%; border-color: rgba(215, 182, 108, .4); border-radius: 0; transform: rotate(45deg); }
+.emblem-japanese { position: relative; z-index: 1; color: rgba(238, 237, 218, .9); font-size: clamp(4rem, 10vw, 8rem); letter-spacing: .12em; text-shadow: 0 0 38px rgba(125, 231, 176, .3); }
+.emblem-orbit { position: absolute; z-index: 1; inset: 4%; border: 1px dashed rgba(113, 232, 172, .33); border-radius: 50%; animation: kaizenOrbit 38s linear infinite; }
+.orbit-two { inset: 17%; border-style: solid; border-color: rgba(215, 182, 108, .35); animation-duration: 51s; animation-direction: reverse; }
+.emblem-caption { position: absolute; bottom: 8%; left: 8%; color: rgba(162, 224, 191, .72); font-size: .54rem; letter-spacing: .18em; line-height: 1.7; }
+.emblem-index { position: absolute; top: 7%; right: 8%; color: rgba(215, 182, 108, .8); font-size: .62rem; letter-spacing: .15em; }
+.kaizen-facts { display: grid; max-width: 780px; padding-top: 1.4rem; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.kaizen-facts div { display: flex; min-height: 50px; align-items: center; gap: .7rem; border-right: 1px solid rgba(207, 218, 207, .14); }
+.kaizen-facts div:last-child { border-right: 0; }
+.kaizen-facts b { color: #d7b66c; font-size: .65rem; font-weight: 500; letter-spacing: .1em; }
+.kaizen-facts span { color: #aeb9b2; font-size: .53rem; letter-spacing: .1em; line-height: 1.5; }
+
+.kaizen-section { padding: clamp(64px, 9vw, 112px) 0; border-bottom: 1px solid rgba(207, 218, 207, .16); scroll-margin-top: 2rem; }
+.kaizen-section-label { display: flex; margin-bottom: clamp(30px, 5vw, 56px); align-items: center; gap: 1rem; color: #a9b4ad; font-size: .57rem; letter-spacing: .15em; }
+.kaizen-section-label span:first-child { color: #d7b66c; }
+.kaizen-section-label i { width: min(100px, 12vw); height: 1px; background: rgba(215, 182, 108, .42); }
+.kaizen-kicker { margin: 0 0 1rem; color: #79dcae; font-size: .58rem; letter-spacing: .17em; }
+.anime-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 9%; }
+.anime-heading h2, .rpg-heading h2, .roster-heading h2 { margin: 0; color: #f3eee4; font-size: clamp(2.6rem, 5vw, 4.7rem); font-weight: 500; letter-spacing: -.045em; line-height: .95; }
+.anime-heading h2 em, .rpg-heading h2 em, .roster-heading h2 em { color: #d7b66c; font-weight: 400; }
+.anime-copy { max-width: 680px; color: #c2c9c3; font: 500 1.16rem/1.7 'Cormorant Garamond', Georgia, serif; }
+.anime-copy p { margin: 0 0 1.1rem; }
+.anime-note { padding: .7rem 0 .7rem 1rem; border-left: 2px solid #6bd9a5; color: #e2d6b9; font-style: italic; }
+.anime-bottomline { display: flex; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid rgba(207, 218, 207, .13); align-items: center; justify-content: space-between; color: #89948c; font: 500 .54rem/1.5 'JetBrains Mono', Consolas, monospace; letter-spacing: .1em; text-transform: uppercase; }
+.anime-bottomline span:nth-child(2) { color: #d7b66c; font-size: 1rem; }
+
+.rpg-heading, .roster-heading { display: grid; margin-bottom: 3rem; grid-template-columns: 1fr .7fr; align-items: end; gap: 8%; }
+.rpg-lede, .roster-heading > p { margin: 0; color: #c2c9c3; font: italic 500 1.18rem/1.6 'Cormorant Garamond', Georgia, serif; }
+.kaizen-timeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(215, 182, 108, .38); }
+.kaizen-timeline article { display: grid; padding: 1.2rem 1rem 0 0; grid-template-columns: 34px 1fr; gap: .6rem; }
+.timeline-index { color: #d7b66c; font: 500 .65rem/1.5 'JetBrains Mono', Consolas, monospace; }
+.kaizen-timeline h3 { margin: 0 0 .55rem; color: #f0ece3; font-size: 1.25rem; font-weight: 500; line-height: 1.2; }
+.kaizen-timeline p { margin: 0; color: #aeb8b1; font: 500 1rem/1.5 'Cormorant Garamond', Georgia, serif; }
+.rpg-footnote { margin: 2rem 0 0; color: #8e9891; font: 500 .56rem/1.6 'JetBrains Mono', Consolas, monospace; letter-spacing: .06em; }
+
+.roster-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.roster-card { position: relative; display: block; min-height: 360px; overflow: hidden; border: 1px solid rgba(194, 210, 198, .18); color: #fff; background: #0a0e0d; text-decoration: none; isolation: isolate; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.roster-card img { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; filter: saturate(.77) brightness(.8); transition: transform .55s ease, filter .35s ease; }
+.roster-card::after { position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(3, 6, 7, .42), transparent 34%, rgba(3, 6, 7, .15) 48%, rgba(3, 6, 7, .95) 100%); content: ''; }
+.roster-card:hover, .roster-card:focus-visible { border-color: rgba(120, 230, 174, .75); box-shadow: 0 18px 52px rgba(0, 0, 0, .3), 0 0 24px rgba(76, 219, 145, .11); transform: translateY(-4px); }
+.roster-card:focus-visible { outline: 2px solid #9deec3; outline-offset: 3px; }
+.roster-card:hover img, .roster-card:focus-visible img { filter: saturate(.95) brightness(.96); transform: scale(1.04); }
+.roster-card-index { position: absolute; top: 14px; left: 14px; color: #b9e8cd; font-size: .5rem; letter-spacing: .14em; }
+.roster-card-copy { position: absolute; right: 16px; bottom: 17px; left: 16px; display: flex; flex-direction: column; gap: .25rem; }
+.roster-card-copy small { color: #d7b66c; font-size: .48rem; letter-spacing: .13em; line-height: 1.5; }
+.roster-card-copy strong { color: #fff; font: 500 clamp(1.45rem, 2.1vw, 2rem)/1 Georgia, serif; }
+.roster-card-copy b { display: flex; margin-top: .45rem; align-items: center; justify-content: space-between; color: #d6e4da; font-size: .5rem; font-weight: 500; letter-spacing: .12em; }
+.roster-card-copy b i { color: #d7b66c; font-size: .85rem; font-style: normal; }
+.roster-connor { border-color: rgba(109, 230, 169, .48); }
+.roster-pride { border-color: rgba(215, 182, 108, .42); }
+.roster-rath { border-color: rgba(174, 65, 67, .45); }
+.roster-eroz { border-color: rgba(198, 103, 163, .42); }
+.roster-footer { display: flex; }
+.kaizen-footer { display: flex; min-height: 78px; align-items: center; justify-content: space-between; gap: 1rem; color: #8f9a92; font-size: .52rem; letter-spacing: .1em; }
+.kaizen-footer a { color: #d2dbd4; text-decoration: none; }
+.kaizen-footer a:hover { color: #8de7bd; }
+.kaizen-footer span { color: #9ca89f; }
+.kaizen-footer i { color: #d7b66c; font-style: normal; }
+
+@keyframes kaizenOrbit { to { transform: rotate(360deg); } }
+
+@media (max-width: 980px) {
+  .kaizen-hero-grid { grid-template-columns: 1fr .8fr; gap: 4%; }
+  .kaizen-hero-emblem { width: min(100%, 390px); }
+  .roster-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kaizen-timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.5rem; }
+}
+
+@media (max-width: 700px) {
+  .realm.jujutsu.kaizen-page { padding: 5.5rem 1rem 1rem; }
+  .kaizen-hero { padding-top: .4rem; }
+  .kaizen-overline { font-size: .51rem; letter-spacing: .14em; }
+  .kaizen-hero-grid, .anime-layout, .rpg-heading, .roster-heading { grid-template-columns: 1fr; gap: 2rem; }
+  .kaizen-hero-grid { min-height: 0; }
+  .kaizen-hero h1 { font-size: clamp(3.6rem, 17vw, 6rem); }
+  .kaizen-hero-emblem { width: min(76vw, 340px); margin: 1rem auto 0; }
+  .kaizen-facts { gap: .4rem; }
+  .kaizen-facts div { gap: .4rem; }
+  .kaizen-facts span { font-size: .45rem; letter-spacing: .04em; }
+  .kaizen-section { padding: 66px 0; }
+  .kaizen-section-label { flex-wrap: wrap; font-size: .5rem; }
+  .anime-heading h2, .rpg-heading h2, .roster-heading h2 { font-size: clamp(2.7rem, 12vw, 4rem); }
+  .anime-layout { gap: 1.5rem; }
+  .anime-copy { font-size: 1.1rem; }
+  .anime-bottomline { gap: .7rem; font-size: .45rem; letter-spacing: .04em; }
+  .rpg-heading, .roster-heading { margin-bottom: 2rem; gap: 1.3rem; }
+  .kaizen-timeline { grid-template-columns: 1fr; gap: 1rem; }
+  .kaizen-timeline article { padding-top: .8rem; }
+  .roster-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .roster-card { min-height: 290px; }
+  .roster-card-copy { right: 11px; bottom: 12px; left: 11px; }
+  .roster-card-copy small { font-size: .42rem; letter-spacing: .08em; }
+  .roster-card-copy strong { font-size: clamp(1.2rem, 6vw, 1.65rem); }
+  .roster-card-index { top: 11px; left: 11px; font-size: .44rem; }
+  .kaizen-footer { padding: 1.2rem 0; flex-wrap: wrap; font-size: .45rem; }
+  .kaizen-footer span { order: -1; width: 100%; }
+}
+
+@media (max-width: 380px) {
+  .roster-grid { grid-template-columns: 1fr; }
+  .roster-card { min-height: 360px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emblem-orbit { animation: none; }
+  .roster-card, .roster-card img, .kaizen-button { transition: none; }
+}

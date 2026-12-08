@@ -114,20 +114,13 @@ Outras referências de Knull, Yuri e paisagens estão armazenadas em `img-knull/
 - Com a preferência por movimento reduzido, o portal do Mundo Kaizen permanece estático, as runas do cursor não giram e o cartão de personagens não amplia.
 ## Universo Jujutsu — Mundo Kaizen
 
-- A história se passa após a morte de Satoru Gojo por Sukuna. Os feiticeiros passaram a ser malvistos e quase não existiam; teoricamente, viviam na clandestinidade. A escola de Jujutsu já não existia.
-- Nesse cenário, a escola convocou Dr. Connor para comparecer, e ele foi enviado a uma missão com os jovens Xande, Ademar, Eros (um dos Sete Pecados Capitais) e Dante.
-- Os próximos eventos da missão serão acrescentados conforme o autor enviar o restante do contexto.
-- A página intermediária do Mundo Kaizen foi reestruturada em blocos legíveis e agora apresenta esse contexto. O cursor nativo só é ocultado depois que o cursor personalizado começa a funcionar.
-- A ficha de Dr. Connor ganhou a seção “O Chamado de Kaizen”, separada da origem pessoal do personagem.
-- O menu de seções do Connor abre em telas até 860 px, com suporte a teclado e estado ARIA; sem JavaScript, os links permanecem visíveis.
-
-
-## Universo Jujutsu — Mundo Kaizen
-
-- A história se passa após a morte de Satoru Gojo por Sukuna. Os feiticeiros passaram a ser malvistos e quase não existiam; teoricamente, viviam na clandestinidade. A escola de Jujutsu já não existia.
-- Nesse cenário, a escola convocou Dr. Connor para comparecer, e ele foi enviado a uma missão com os jovens Xande, Ademar, Eroz (um dos Sete Pecados Capitais) e Dante.
-- Os próximos eventos da missão serão acrescentados conforme o autor enviar o restante do contexto.
-- A página intermediária do Mundo Kaizen foi reestruturada em blocos legíveis e agora apresenta esse contexto. O cursor nativo só é ocultado depois que o cursor personalizado começa a funcionar.
+- A página `mundo-jujutsu.html` apresenta primeiro uma introdução e sinopse do anime: maldições surgem de emoções negativas, feiticeiros as exorcizam, e Yuji Itadori se torna receptáculo de Sukuna.
+- Depois, separa a continuidade original do RPG: após a morte de Satoru Gojo por Sukuna, feiticeiros passam a ser malvistos e agem clandestinamente; a escola de Jujutsu deixou de funcionar, mas seus remanescentes convocam Dr. Connor para uma missão. O Jogo do Abate se aproxima na cronologia da campanha.
+- O elenco em destaque tem oito cartões: Dr. Connor e os sete núcleos dos Sete Pecados Capitais (Eroz, Pride, Caim, Rath, Bevignate, Paimon e Nosferatu). Cada cartão leva à ficha ou ao dossiê do personagem.
+- Ademar, Xande e Dante fazem parte do contexto da missão, mas aguardam as descrições e imagens do autor antes de receberem cartões de personagem.
+- Os links para os Sete Pecados abrem a página `sete-pecados.html` no perfil correspondente e expandem o dossiê selecionado.
+- A página usa um selo visual original em CSS, layout responsivo e respeita a preferência de movimento reduzido.
+- A ficha de Dr. Connor mantém a seção “O Chamado de Kaizen”, separada da origem pessoal do personagem. O menu de seções do Connor abre em telas até 860 px, com suporte a teclado e estado ARIA; sem JavaScript, os links permanecem visíveis.
 
 ### Os Sete Pecados Capitais
 

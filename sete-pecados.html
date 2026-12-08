@@ -46,7 +46,7 @@
         <span class="hero-seal" aria-hidden="true">七</span>
       </section>
 
-      <section class="core-section" aria-labelledby="eroz-title">
+      <section class="core-section" id="eroz" aria-labelledby="eroz-title">
         <div class="section-kicker"><span>01 / O hospedeiro</span><i></i><span>Consciência principal</span></div>
         <div class="core-card">
           <div class="core-heading">
@@ -93,7 +93,7 @@
         </div>
 
         <div class="sin-grid">
-          <article class="sin-card pride">
+          <article class="sin-card pride" id="pride">
             <figure><img src="img-7-pecados/pride.png" alt="Retrato de Pride" loading="lazy"><figcaption>01 · Núcleo</figcaption></figure>
             <div class="sin-copy">
               <p class="sin-label">Orgulho</p><h3>Pride</h3>
@@ -108,7 +108,7 @@
             </div>
           </article>
 
-          <article class="sin-card caim">
+          <article class="sin-card caim" id="caim">
             <figure><img src="img-7-pecados/caim.png" alt="Retrato de Caim" loading="lazy"><figcaption>02 · Núcleo</figcaption></figure>
             <div class="sin-copy">
               <p class="sin-label">Inveja</p><h3>Caim</h3>
@@ -123,7 +123,7 @@
             </div>
           </article>
 
-          <article class="sin-card rath">
+          <article class="sin-card rath" id="rath">
             <figure><img src="img-7-pecados/rath.png" alt="Retrato de Rath" loading="lazy"><figcaption>03 · Núcleo</figcaption></figure>
             <div class="sin-copy">
               <p class="sin-label">Ira</p><h3>Rath</h3>
@@ -138,7 +138,7 @@
             </div>
           </article>
 
-          <article class="sin-card bevignate">
+          <article class="sin-card bevignate" id="bevignate">
             <figure><img src="img-7-pecados/bevignate.png" alt="Retrato de Bevignate" loading="lazy"><figcaption>04 · Núcleo</figcaption></figure>
             <div class="sin-copy">
               <p class="sin-label">Preguiça</p><h3>Bevignate</h3>
@@ -153,7 +153,7 @@
             </div>
           </article>
 
-          <article class="sin-card paimon">
+          <article class="sin-card paimon" id="paimon">
             <figure><img src="img-7-pecados/paimon.png" alt="Retrato de Paimon" loading="lazy"><figcaption>05 · Núcleo</figcaption></figure>
             <div class="sin-copy">
               <p class="sin-label">Ganância</p><h3>Paimon</h3>
@@ -168,7 +168,7 @@
             </div>
           </article>
 
-          <article class="sin-card nosferatu">
+          <article class="sin-card nosferatu" id="nosferatu">
             <figure><img src="img-7-pecados/nosferatu.png" alt="Retrato de Nosferatu" loading="lazy"><figcaption>06 · Núcleo</figcaption></figure>
             <div class="sin-copy">
               <p class="sin-label">Gula</p><h3>Nosferatu</h3>
@@ -207,5 +207,12 @@
       <span>Arquivo dos Destinos <i>·</i> Universo Jujutsu</span>
       <a href="index.html">Ir ao Nexo Central ↗</a>
     </footer>
+    <script>
+      const linkedCharacter = window.location.hash
+        ? document.getElementById(window.location.hash.slice(1))
+        : null;
+      const linkedDossier = linkedCharacter?.querySelector("details");
+      linkedDossier?.setAttribute("open", "");
+    </script>
   </body>
 </html>
