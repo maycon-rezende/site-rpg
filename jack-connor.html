@@ -241,6 +241,15 @@
     border:1px solid var(--line);
     padding:0.4rem 0.8rem;
   }
+  .scarlet-shortcut{
+    display:none;align-items:center;justify-content:center;padding:.45rem .65rem;
+    border:1px solid rgba(194,58,94,.45);color:var(--scarlet-bright);
+    font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.04em;
+    text-decoration:none;white-space:nowrap;transition:color .2s ease,border-color .2s ease,background .2s ease;
+  }
+  .scarlet-shortcut:hover,.scarlet-shortcut:focus-visible{color:#ffd1dc;border-color:var(--scarlet-bright);background:rgba(138,33,64,.14)}
+  nav ul a.scarlet-nav-link{color:var(--scarlet-bright)}
+  nav ul a.scarlet-nav-link:hover,nav ul a.scarlet-nav-link:focus-visible{color:#ffd1dc}
   #navlinks{ display:flex; }
   .navtoggle{
     display:none;
@@ -1081,8 +1090,9 @@
   @keyframes runeBreathe{50%{opacity:.35;letter-spacing:1.55rem;filter:blur(.5px)}}
   @keyframes mistDrift{50%{transform:translateX(7%) scale(1.12);opacity:.95}}
 
-  .scarlet-door{min-height:clamp(220px,34vh,360px);display:grid;place-items:center;padding:3rem 1rem;border-top:1px solid rgba(194,58,94,.28);background:radial-gradient(ellipse at center,rgba(138,33,64,.14),transparent 62%)}
-  .scarlet-door-link{color:var(--scarlet-bright);text-decoration:none;font-family:'Marcellus',serif;font-size:clamp(1.4rem,3.2vw,2.3rem);letter-spacing:.08em;text-align:center;text-shadow:0 0 24px rgba(194,58,94,.32);transition:color .25s ease,text-shadow .25s ease,transform .25s ease}
+    .scarlet-door{min-height:clamp(220px,34vh,360px);display:grid;place-items:center;padding:3rem 1rem;border-top:1px solid rgba(194,58,94,.28);background:radial-gradient(ellipse at center,rgba(138,33,64,.14),transparent 62%)}
+  .scarlet-door.reveal-section{opacity:1;transform:none}
+  .scarlet-door-link{display:grid;gap:.25rem;color:var(--scarlet-bright);text-decoration:none;font-family:'Marcellus',serif;font-size:clamp(1.4rem,3.2vw,2.3rem);letter-spacing:.08em;text-align:center;text-shadow:0 0 24px rgba(194,58,94,.32);transition:color .25s ease,text-shadow .25s ease,transform .25s ease}
   .scarlet-door-link:hover,.scarlet-door-link:focus-visible{color:#ffd1dc;text-shadow:0 0 34px rgba(255,49,94,.68);transform:translateY(-2px)}
   .scarlet-door-link:focus-visible{outline:2px solid var(--scarlet-bright);outline-offset:8px}
   footer{
@@ -1130,7 +1140,7 @@
     .artifact-trigger,.cauldron-trigger{ width:min(100%,360px); min-width:0; padding:.85rem .75rem; font-size:.64rem; letter-spacing:.1em; line-height:1.4; }
     .conjuration-runes{ max-width:90vw; overflow:hidden; font-size:.75rem; letter-spacing:.65rem; }
     .rift-label{ width:90%; text-align:center; letter-spacing:.2em; }
-    footer{ padding-left:1rem; padding-right:1rem; line-height:1.6; }
+  footer{ padding-left:1rem; padding-right:1rem; line-height:1.6; }
   }
   @media (max-width: 380px){
     nav{ padding-left:.8rem; padding-right:.8rem; }
@@ -1157,22 +1167,27 @@
   section,.hero,.hero-inner,.wrap,.section-head,.companion,.companion-text,.path-track,.spell-grid,.combo-grid,.role-row{ min-width:0; width:100%; }
   img,canvas,svg,video{ max-width:100%; }
   .conjuration-runes,.rift-label,.hero-text,.companion-text,.gallery-caption,.conjured-vision figcaption{ overflow-wrap:anywhere; }
-  @media (max-width:1100px){
-    nav{ display:grid; grid-template-columns:minmax(0,1fr) auto auto; }
-    nav .brand{ grid-column:1; grid-row:1; max-width:100%; }
-    nav .navtoggle{ grid-column:2; grid-row:1; }
-    html.nav-menu-ready nav .navtoggle{ display:inline-flex; }
-    nav .back{ grid-column:3; grid-row:1; padding:.4rem .6rem; white-space:nowrap; }
-    nav #navlinks{ grid-column:1 / -1; grid-row:2; flex-direction:column; align-items:flex-start; max-width:100%; overflow:visible; margin:0; padding:.75rem 0 0; gap:.75rem; }
-    nav #navlinks.is-open{ display:flex!important; }
-    html.nav-menu-ready nav #navlinks:not(.is-open){ display:none!important; }
-    nav{ padding:.85rem 1rem; gap:.75rem; }
-    nav .brand{ max-width:70%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-    .hero{ width:100vw; max-width:100%; padding-left:1rem!important; padding-right:1rem!important; }
-    .hero-inner{ max-width:100%; margin:0; }
-    section{ width:100%; max-width:100%; margin-left:0; margin-right:0; }
+    @media (max-width:1450px){
+    nav{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;align-items:center}
+    nav .brand{grid-column:1;grid-row:1;max-width:100%;min-width:0;white-space:normal;line-height:1.3}
+    nav .navtoggle{grid-column:2;grid-row:1}
+    html.nav-menu-ready nav .navtoggle{display:inline-flex}
+    nav .scarlet-shortcut{display:inline-flex;grid-column:3;grid-row:1}
+    nav .back{grid-column:4;grid-row:1;padding:.4rem .6rem;white-space:nowrap}
+    nav #navlinks{grid-column:1/-1;grid-row:2;flex-direction:column;align-items:flex-start;max-width:100%;overflow:visible;margin:0;padding:.75rem 0 0;gap:.75rem}
+    nav #navlinks.is-open{display:flex!important}
+    html.nav-menu-ready nav #navlinks:not(.is-open){display:none!important}
+    nav{padding:.85rem 1rem;gap:.75rem}
+    .hero{width:100vw;max-width:100%;padding-left:1rem!important;padding-right:1rem!important}
+    .hero-inner{max-width:100%;margin:0}
+    section{width:100%;max-width:100%;margin-left:0;margin-right:0}
   }
-</style>
+  @media (max-width:640px){
+    nav{grid-template-columns:minmax(0,1fr) auto auto}
+    nav .brand{font-size:.68rem;letter-spacing:.04em}
+    nav .scarlet-shortcut{display:none}
+    nav .back{grid-column:3;font-size:.62rem;padding:.4rem .5rem}
+  }</style>
 </head>
 <body>
 <div class="intro-veil" aria-hidden="true"><div class="intro-title">O Feiticeiro do Destino</div></div>
@@ -1182,7 +1197,7 @@
 <div class="magic-overlay" style="position:fixed; inset:0; pointer-events:none; z-index:0; background:linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.04) 45%, transparent 100%); animation:sweep 9s linear infinite; opacity:.75;"></div>
 
 <nav>
-  <a class="brand" href="index.html">Arquivo dos Destinos<span> · Brian Taylor Connor</span></a>
+  <a class="brand" href="intro.html">Arquivo dos Destinos<span> · Brian Taylor Connor</span></a>
   <ul id="navlinks">
     <li><a href="#origem">Origem</a></li>
     <li><a href="#kaizen">Mundo Kaizen</a></li>
@@ -1192,9 +1207,11 @@
     <li><a href="#arma">Arma</a></li>
     <li><a href="#caminho">Caminho do Poder</a></li>
     <li><a href="#protocolo">Protocolo Connor</a></li>
+    <li><a class="scarlet-nav-link scarlet-entry-link" href="feiticeira-escarlate.html">Feiticeira Escarlate</a></li>
   </ul>
+  <a class="scarlet-shortcut scarlet-entry-link" href="feiticeira-escarlate.html">Feiticeira Escarlate</a>
   <button class="navtoggle" id="navToggle" type="button" aria-label="Abrir menu de seções" aria-expanded="false" aria-controls="navlinks">Seções <span class="navtoggle-icon" aria-hidden="true">☰</span></button>
-  <a class="back" href="index.html">← Arquivo</a>
+  <a class="back" href="intro.html">← Arquivo</a>
 </nav>
 <script>
   const navToggle = document.querySelector('#navToggle');
@@ -1826,7 +1843,7 @@
 </section>
 
 <section class="scarlet-door" aria-label="Atravessar para a realidade escarlate">
-  <a class="scarlet-door-link" href="feiticeira-escarlate.html">Feiticeira Escarlate</a>
+  <a class="scarlet-door-link" href="feiticeira-escarlate.html" aria-label="Feiticeira Escarlate">Feiticeira Escarlate</a>
 </section>
 <footer>
   Arquivo dos Destinos · Personagem original de RPG · <a href="index.html">← Voltar à galeria</a>
@@ -1914,8 +1931,8 @@ document.querySelectorAll('section').forEach((section) => {
 
 applySectionTheme(document.querySelector('section.hero'));
 
-const scarletDoorLink = document.querySelector('.scarlet-door-link');
-if (scarletDoorLink) {
+const scarletLinks = document.querySelectorAll('.scarlet-entry-link, .scarlet-door-link');
+if (scarletLinks.length) {
   const transitionOverlay = document.createElement('div');
   transitionOverlay.className = 'magic-transition';
   transitionOverlay.innerHTML = '<i></i><b class="reality-lens"></b><b class="reality-slice slice-one"></b><b class="reality-slice slice-two"></b><b class="reality-slice slice-three"></b><span>A realidade está sendo reescrita</span>';
@@ -1959,19 +1976,21 @@ if (scarletDoorLink) {
   document.head.appendChild(style);
 
   let transitionStarted = false;
-  scarletDoorLink.addEventListener('click', (event) => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    if (transitionStarted) return;
-    transitionStarted = true;
-    scarletDoorLink.setAttribute('aria-disabled', 'true');
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      window.location.assign(scarletDoorLink.href);
-      return;
-    }
-    document.body.classList.add('reality-warp');
-    transitionOverlay.classList.add('active');
-    window.setTimeout(() => window.location.assign(scarletDoorLink.href), 1150);
+  scarletLinks.forEach((scarletLink) => {
+    scarletLink.addEventListener('click', (event) => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (transitionStarted) return;
+      transitionStarted = true;
+      scarletLink.setAttribute('aria-disabled', 'true');
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        window.location.assign(scarletLink.href);
+        return;
+      }
+      document.body.classList.add('reality-warp');
+      transitionOverlay.classList.add('active');
+      window.setTimeout(() => window.location.assign(scarletLink.href), 1150);
+    });
   });
 }
 window.addEventListener('mousemove', (event) => {
