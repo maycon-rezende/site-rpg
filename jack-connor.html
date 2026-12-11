@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr. Jack Connor — O Feiticeiro Supremo do Destino</title>
+<title>Dr. Brian Taylor Connor — O Feiticeiro Supremo do Destino</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1081,6 +1081,10 @@
   @keyframes runeBreathe{50%{opacity:.35;letter-spacing:1.55rem;filter:blur(.5px)}}
   @keyframes mistDrift{50%{transform:translateX(7%) scale(1.12);opacity:.95}}
 
+  .scarlet-door{min-height:clamp(220px,34vh,360px);display:grid;place-items:center;padding:3rem 1rem;border-top:1px solid rgba(194,58,94,.28);background:radial-gradient(ellipse at center,rgba(138,33,64,.14),transparent 62%)}
+  .scarlet-door-link{color:var(--scarlet-bright);text-decoration:none;font-family:'Marcellus',serif;font-size:clamp(1.4rem,3.2vw,2.3rem);letter-spacing:.08em;text-align:center;text-shadow:0 0 24px rgba(194,58,94,.32);transition:color .25s ease,text-shadow .25s ease,transform .25s ease}
+  .scarlet-door-link:hover,.scarlet-door-link:focus-visible{color:#ffd1dc;text-shadow:0 0 34px rgba(255,49,94,.68);transform:translateY(-2px)}
+  .scarlet-door-link:focus-visible{outline:2px solid var(--scarlet-bright);outline-offset:8px}
   footer{
     text-align:center;
     padding:5vh 6vw 7vh;
@@ -1178,7 +1182,7 @@
 <div class="magic-overlay" style="position:fixed; inset:0; pointer-events:none; z-index:0; background:linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.04) 45%, transparent 100%); animation:sweep 9s linear infinite; opacity:.75;"></div>
 
 <nav>
-  <a class="brand" href="index.html">Arquivo dos Destinos<span> · Jack Connor</span></a>
+  <a class="brand" href="index.html">Arquivo dos Destinos<span> · Brian Taylor Connor</span></a>
   <ul id="navlinks">
     <li><a href="#origem">Origem</a></li>
     <li><a href="#kaizen">Mundo Kaizen</a></li>
@@ -1188,7 +1192,6 @@
     <li><a href="#arma">Arma</a></li>
     <li><a href="#caminho">Caminho do Poder</a></li>
     <li><a href="#protocolo">Protocolo Connor</a></li>
-    <li><a href="#escarlate">Feiticeira Escarlate</a></li>
   </ul>
   <button class="navtoggle" id="navToggle" type="button" aria-label="Abrir menu de seções" aria-expanded="false" aria-controls="navlinks">Seções <span class="navtoggle-icon" aria-hidden="true">☰</span></button>
   <a class="back" href="index.html">← Arquivo</a>
@@ -1236,13 +1239,13 @@
   <div class="hero-inner">
     <div class="hero-text">
       <span class="eyebrow">Tomo 01 · Dossiê Ativo</span>
-      <h1>Dr. Jack<br>Connor</h1>
+      <h1>Dr. Brian<br>Taylor Connor</h1>
       <p class="title">Neurocirurgião &amp; Feiticeiro Supremo do Destino</p>
       <p class="lede">Ele carrega o melhor de dois mundos: a precisão cirúrgica e a curiosidade científica do Doutor Estranho, e o domínio absoluto sobre a realidade do Senhor Destino. Nos seus olhos verde-escuro, o próprio tempo se dobra.</p>
       <p class="hero-quote">"Todos os caminhos se curvam diante do meu olhar."</p>
     </div>
     <div class="portrait-frame connor-stage">
-      <img src="img-connor/connor-supremo.png" alt="Dr. Jack Connor, Feiticeiro Supremo do Destino">
+      <img src="img-connor/connor-supremo.png" alt="Dr. Brian Taylor Connor, Feiticeiro Supremo do Destino">
       <div class="portrait-cap">Registro Visual · Olhos do Destino Ativos</div>
     </div>
   </div>
@@ -1253,7 +1256,7 @@
     <div class="section-head">
       <span class="eyebrow">I · Galeria Arcana</span>
       <h2>Faces do Feiticeiro</h2>
-      <p>Várias aparições de Jack em seus caminhos mais místicos: da medicina ao trono, do mago ao destino.</p>
+      <p>Várias aparições de Brian em seus caminhos mais místicos: da medicina ao trono, do mago ao destino.</p>
     </div>
     <button class="artifact-trigger" type="button" aria-label="Revelar as faces do feiticeiro">
       <span class="sigil">✧</span>
@@ -1262,19 +1265,19 @@
     </button>
     <div class="magic-gallery-grid" aria-live="off">
       <div class="magic-card">
-        <img src="img-connor/connor-supremo.png" alt="Jack Connor em forma suprema">
+        <img src="img-connor/connor-supremo.png" alt="Brian Taylor Connor em forma suprema">
         <div class="gallery-caption">Supremacia Arcana</div>
       </div>
       <div class="magic-card">
-        <img src="img-connor/mago-supremo.png" alt="Jack Connor como mago supremo">
+        <img src="img-connor/mago-supremo.png" alt="Brian Taylor Connor como mago supremo">
         <div class="gallery-caption">Mago Supremo</div>
       </div>
       <div class="magic-card">
-        <img src="img-connor/feiticeiro.png" alt="Jack Connor como feiticeiro">
+        <img src="img-connor/feiticeiro.png" alt="Brian Taylor Connor como feiticeiro">
         <div class="gallery-caption">Feiticeiro do Destino</div>
       </div>
       <div class="magic-card">
-        <img src="img-connor/dr-connor.png" alt="Jack Connor em versão clínica">
+        <img src="img-connor/dr-connor.png" alt="Brian Taylor Connor em versão clínica">
         <div class="gallery-caption">Origem Médica</div>
       </div>
     </div>
@@ -1291,7 +1294,7 @@
   </div>
   <div class="origem-grid">
     <div>
-      <p>Antes de qualquer feitiço, Jack Connor foi um cirurgião. Suas mãos aprenderam a precisão salvando vidas em uma mesa de cirurgia — o mesmo tipo de precisão que, anos depois, aprenderia a canalizar em runas, barreiras e cortes que rasgam a própria técnica de um inimigo.</p>
+      <p>Antes de qualquer feitiço, Brian Taylor Connor foi um cirurgião. Suas mãos aprenderam a precisão salvando vidas em uma mesa de cirurgia — o mesmo tipo de precisão que, anos depois, aprenderia a canalizar em runas, barreiras e cortes que rasgam a própria técnica de um inimigo.</p>
       <p>Ele não escolheu apenas um caminho místico: herdou o melhor de dois. Do Doutor Supremo, a versatilidade arcana, a projeção astral, o domínio sobre portais e a manipulação da realidade. Do Senhor Destino, a soberba controlada, a armadura de convicção e a certeza fria de que o destino pode — e deve — ser reescrito por quem tem força o suficiente para reescrevê-lo.</p>
       <p>O resultado é um feiticeiro supremo que não apenas reage à magia ao seu redor: ele a lê, a desmonta, e devolve nos seus próprios termos. Ao seu lado, a Feiticeira Escarlate — não como aliada ocasional, mas como companheira que compartilha o peso da realidade que ele insiste em moldar.</p>
     </div>
@@ -1343,32 +1346,32 @@
   <div class="section-head">
     <span class="eyebrow">II · Poder Ocular</span>
     <h2>Os Olhos do Destino</h2>
-    <p>Quando ativados, o verde-escuro dos olhos de Jack se fragmenta em camadas giratórias de runas douradas — engrenagens etéreas onde se veem reflexos de futuros possíveis, como se o próprio tempo se movesse dentro de sua íris.</p>
+    <p>Quando ativados, o verde-escuro dos olhos de Brian se fragmenta em camadas giratórias de runas douradas — engrenagens etéreas onde se veem reflexos de futuros possíveis, como se o próprio tempo se movesse dentro de sua íris.</p>
   </div>
   <div class="eyes-panel">
     <div class="eyes-grid">
       <div class="eye-power">
         <h3>1. Percepção Causal Absoluta</h3>
-        <p>Jack enxerga o fio do destino de todas as criaturas ao seu redor, prevendo ações, reações e probabilidades com precisão quase perfeita — um poder análogo à premonição.</p>
+        <p>Brian enxerga o fio do destino de todas as criaturas ao seu redor, prevendo ações, reações e probabilidades com precisão quase perfeita — um poder análogo à premonição.</p>
         <span class="mech">Mecânica: +3 em testes de percepção e esquiva · 1 re-roll forçado por combate</span>
       </div>
       <div class="eye-power">
         <h3>2. Controle Temporal Parcial</h3>
-        <p>Em sinergia com o Olho de Agamotto, Jack pode pausar, reverter ou acelerar pequenas frações do tempo local: congelar um projétil no ar, reverter um golpe já recebido, ou agir uma vez extra no turno.</p>
+        <p>Em sinergia com o Olho de Agamotto, Brian pode pausar, reverter ou acelerar pequenas frações do tempo local: congelar um projétil no ar, reverter um golpe já recebido, ou agir uma vez extra no turno.</p>
         <span class="mech">Custo: 8 PE por uso</span>
       </div>
       <div class="eye-power">
         <h3>3. Leitura de Realidade / Decodificação</h3>
-        <p>Jack vê a estrutura de feitiços e técnicas inimigas, compreendendo imediatamente seus mecanismos — podendo anular, replicar ou adaptar um feitiço após observá-lo uma única vez.</p>
+        <p>Brian vê a estrutura de feitiços e técnicas inimigas, compreendendo imediatamente seus mecanismos — podendo anular, replicar ou adaptar um feitiço após observá-lo uma única vez.</p>
         <span class="mech">+2 CD contra controle · +2 na Anulação de Técnica</span>
       </div>
       <div class="eye-power">
         <h3>4. Consciência Multidimensional</h3>
-        <p>Jack enxerga múltiplas realidades simultaneamente, "vendo" versões alternativas de um combate antes que ocorram — o que amplifica sua Manipulação da Realidade com base em probabilidades calculadas em tempo real.</p>
+        <p>Brian enxerga múltiplas realidades simultaneamente, "vendo" versões alternativas de um combate antes que ocorram — o que amplifica sua Manipulação da Realidade com base em probabilidades calculadas em tempo real.</p>
         <span class="mech">Amplifica: Manipulação da Realidade</span>
       </div>
     </div>
-    <p style="margin-top:2rem; color:var(--ink-muted); font-size:0.92rem;">Dentro do Trono dos Destinos, os Olhos do Destino atingem seu auge: Jack vê todas as ações possíveis de seus oponentes e escolhe qual linha temporal se torna real. Enquanto ativo, ele não luta reagindo — luta decidindo. Tudo o que o inimigo fizer, ele já viu acontecer, e já planejou a resposta.</p>
+    <p style="margin-top:2rem; color:var(--ink-muted); font-size:0.92rem;">Dentro do Trono dos Destinos, os Olhos do Destino atingem seu auge: Brian vê todas as ações possíveis de seus oponentes e escolhe qual linha temporal se torna real. Enquanto ativo, ele não luta reagindo — luta decidindo. Tudo o que o inimigo fizer, ele já viu acontecer, e já planejou a resposta.</p>
     <p class="fate-motto">"Todos os caminhos se curvam diante do meu olhar."</p>
   </div>
 </section>
@@ -1378,7 +1381,7 @@
   <div class="section-head">
     <span class="eyebrow">III · Grimório</span>
     <h2>Feitiços</h2>
-    <p>O repertório místico de Jack, organizado por grau — do conhecimento fundamental até a manipulação absoluta da realidade.</p>
+    <p>O repertório místico de Brian, organizado por grau — do conhecimento fundamental até a manipulação absoluta da realidade.</p>
   </div>
 
   <div class="grau-group">
@@ -1457,7 +1460,7 @@
     <div class="grau-title"><span>Grau 5 — Manipulação da Existência</span></div>
     <details class="spell">
       <summary>Manipulação de Realidade</summary>
-      <div class="spell-body"><p>Pode alterar a realidade em certa escala usando magia. <em>(Feitiço Favorito de Jack.)</em></p></div>
+      <div class="spell-body"><p>Pode alterar a realidade em certa escala usando magia. <em>(Feitiço Favorito de Brian.)</em></p></div>
     </details>
     <details class="spell">
       <summary>Alteração da Realidade</summary>
@@ -1478,7 +1481,7 @@
     <div class="grand-spell">
       <span class="g-eyebrow">Feitiço Exclusivo</span>
       <h3>Ruptura dos Mil Destinos</h3>
-      <p style="margin-bottom:1.2rem;">Uma habilidade de "Contrafeitiço de Destino": ao invés de romper com força, Jack redireciona a linha do feitiço para outro alvo — uma anulação adaptada.</p>
+      <p style="margin-bottom:1.2rem;">Uma habilidade de "Contrafeitiço de Destino": ao invés de romper com força, Brian redireciona a linha do feitiço para outro alvo — uma anulação adaptada.</p>
       <div class="statline">
         <span>Nível: Supremo (5)</span>
         <span>Alcance: 30m (ponto central)</span>
@@ -1487,7 +1490,7 @@
         <span>Componentes: Somático + Verbal + Foco</span>
         <span>Custo: 9 PE</span>
       </div>
-      <p>Jack concentra sua energia amaldiçoada em um único ponto, onde o tecido da realidade se parte em mil linhas de destino divergentes. As linhas colapsam sobre si mesmas, causando uma implosão seguida de uma onda de choque destrutiva.</p>
+      <p>Brian concentra sua energia amaldiçoada em um único ponto, onde o tecido da realidade se parte em mil linhas de destino divergentes. As linhas colapsam sobre si mesmas, causando uma implosão seguida de uma onda de choque destrutiva.</p>
       <h4>Efeito</h4>
       <ul>
         <li>Dano base: 12d12 (força do destino) — tratado como dano absoluto, ignora resistências comuns.</li>
@@ -1504,7 +1507,7 @@
 
       <div class="toggle-fav">
         <span class="fav-badge">Versão Favorita (Aprimorada)</span>
-        <p>Quando designada como Feitiço Favorito, a Ruptura é ampliada pela habilidade Inata de Jack. As linhas de destino se entrelaçam, criando um nó cósmico de destruição que rasga matéria, tempo e energia.</p>
+        <p>Quando designada como Feitiço Favorito, a Ruptura é ampliada pela habilidade Inata de Brian. As linhas de destino se entrelaçam, criando um nó cósmico de destruição que rasga matéria, tempo e energia.</p>
         <ul style="margin-top:0.8rem;">
           <li>Dano base: 15d12 + 20 (dano fixo adicional).</li>
           <li>Crítico de Realidade: falha por 5+ no teste = desintegração total (nenhum corpo resta).</li>
@@ -1523,7 +1526,7 @@
   <div class="section-head">
     <span class="eyebrow">IV · Progressão</span>
     <h2>Habilidades por Nível</h2>
-    <p>Conforme Jack avança em domínio, sua maestria arcana se expande em camadas — da precisão dos feitiços até a fusão entre esgrima e feitiçaria.</p>
+    <p>Conforme Brian avança em domínio, sua maestria arcana se expande em camadas — da precisão dos feitiços até a fusão entre esgrima e feitiçaria.</p>
   </div>
 
   <div class="level-track">
@@ -1531,7 +1534,7 @@
       <span class="lvl-tag">Nível 2</span>
       <div class="ability">
         <h4>Abastecido pelo Sangue</h4>
-        <p>Fundamento inicial da progressão de Jack como Especialista em Técnicas.</p>
+        <p>Fundamento inicial da progressão de Brian como Especialista em Técnicas.</p>
       </div>
     </div>
 
@@ -1539,15 +1542,15 @@
       <span class="lvl-tag">Nível 4</span>
       <div class="ability">
         <h4>Feitiço Favorito</h4>
-        <p>Um dos feitiços de Jack é levado a um nível superior de maneira natural. Ao escolher, o feitiço recebe uma Melhoria de Ritual permanente e imutável, contabilizada como efeito já aplicado ao realizar um ritual.</p>
+        <p>Um dos feitiços de Brian é levado a um nível superior de maneira natural. Ao escolher, o feitiço recebe uma Melhoria de Ritual permanente e imutável, contabilizada como efeito já aplicado ao realizar um ritual.</p>
       </div>
       <div class="ability">
         <h4>Feitiços Refinados</h4>
-        <p>Seus feitiços são refinados pelo controle de energia de Jack, tornando-se mais difíceis de resistir. Ele soma metade do bônus de treinamento no cálculo de CD de Feitiços e Aptidões Amaldiçoadas.</p>
+        <p>Seus feitiços são refinados pelo controle de energia de Brian, tornando-se mais difíceis de resistir. Ele soma metade do bônus de treinamento no cálculo de CD de Feitiços e Aptidões Amaldiçoadas.</p>
       </div>
       <div class="ability">
         <h4>Energia Inacabável</h4>
-        <p>O máximo de energia amaldiçoada de Jack aumenta em um valor igual a metade do seu nível de Especialista em Técnicas.</p>
+        <p>O máximo de energia amaldiçoada de Brian aumenta em um valor igual a metade do seu nível de Especialista em Técnicas.</p>
       </div>
     </div>
 
@@ -1555,11 +1558,11 @@
       <span class="lvl-tag">Nível 6</span>
       <div class="ability">
         <h4>Incapaz de Falhar</h4>
-        <p>Ao realizar uma rolagem de aptidão amaldiçoada (exceto Aptidões de Domínio), Jack pode gastar 2 pontos de energia amaldiçoada para somar seu modificador de Inteligência ou Sabedoria ao resultado — uma vez por aptidão usada na rodada.</p>
+        <p>Ao realizar uma rolagem de aptidão amaldiçoada (exceto Aptidões de Domínio), Brian pode gastar 2 pontos de energia amaldiçoada para somar seu modificador de Inteligência ou Sabedoria ao resultado — uma vez por aptidão usada na rodada.</p>
       </div>
       <div class="ability">
         <h4>Nível Perfeito</h4>
-        <p>Jack escolhe um nível de feitiço para aprimorar: todos os feitiços daquele nível têm CD de resistência aumentada em 2. Nos níveis 12 e 18, pode escolher outro nível de feitiço para o mesmo bônus.</p>
+        <p>Brian escolhe um nível de feitiço para aprimorar: todos os feitiços daquele nível têm CD de resistência aumentada em 2. Nos níveis 12 e 18, pode escolher outro nível de feitiço para o mesmo bônus.</p>
       </div>
     </div>
 
@@ -1567,7 +1570,7 @@
       <span class="lvl-tag">Nível 8</span>
       <div class="ability">
         <h4>Expansão dos Fundamentos</h4>
-        <p>Jack aprende uma Mudança de Fundamento adicional. No nível 12, aprende mais uma.</p>
+        <p>Brian aprende uma Mudança de Fundamento adicional. No nível 12, aprende mais uma.</p>
       </div>
       <div class="ability">
         <h4>Mira Aperfeiçoada</h4>
@@ -1576,11 +1579,11 @@
       </div>
       <div class="ability">
         <h4>Liberações Expandidas</h4>
-        <p>Jack recebe uma Liberação Máxima adicional. Nos níveis 12 e 16, recebe mais uma.</p>
+        <p>Brian recebe uma Liberação Máxima adicional. Nos níveis 12 e 16, recebe mais uma.</p>
       </div>
       <div class="ability">
         <h4>Feitiço Preciso</h4>
-        <p>Ao usar um feitiço com teste de ataque, Jack pode gastar 1 PE para +2 de acerto, ou 2 PE para +4 de acerto.</p>
+        <p>Ao usar um feitiço com teste de ataque, Brian pode gastar 1 PE para +2 de acerto, ou 2 PE para +4 de acerto.</p>
       </div>
     </div>
 
@@ -1588,11 +1591,11 @@
       <span class="lvl-tag">Nível 12</span>
       <div class="ability">
         <h4>Destruição Focada</h4>
-        <p>Ao invés de espalhar a destruição, Jack a foca em um único ponto ou criatura. Feitiços de dano de alvo único ignoram RD igual ao modificador de Inteligência ou Sabedoria, e têm o dano aumentado em dados iguais a metade do bônus de treinamento.</p>
+        <p>Ao invés de espalhar a destruição, Brian a foca em um único ponto ou criatura. Feitiços de dano de alvo único ignoram RD igual ao modificador de Inteligência ou Sabedoria, e têm o dano aumentado em dados iguais a metade do bônus de treinamento.</p>
       </div>
       <div class="ability">
         <h4>Esgrimista Jujutsu</h4>
-        <p>Mesclando combate e feitiçaria ao máximo, Jack se torna digno de ser visto como um esgrimista jujutsu. Ao utilizar Combate Amaldiçoado, também pode usar um Feitiço Auxiliar tendo a si mesmo como alvo, desde que o custo padrão seja uma Ação Bônus.</p>
+        <p>Mesclando combate e feitiçaria ao máximo, Brian se torna digno de ser visto como um esgrimista jujutsu. Ao utilizar Combate Amaldiçoado, também pode usar um Feitiço Auxiliar tendo a si mesmo como alvo, desde que o custo padrão seja uma Ação Bônus.</p>
         <span class="prereq">Pré-requisito: Combate Amaldiçoado</span>
       </div>
     </div>
@@ -1601,7 +1604,7 @@
       <span class="lvl-tag">Talento</span>
       <div class="ability">
         <h4>Afinidade com Técnica</h4>
-        <p>Com uma afinidade superior à sua técnica amaldiçoada, Jack desenvolve mais extensões dela. Recebe um Feitiço adicional — e mais um nos níveis 5, 10, 15 e 20.</p>
+        <p>Com uma afinidade superior à sua técnica amaldiçoada, Brian desenvolve mais extensões dela. Recebe um Feitiço adicional — e mais um nos níveis 5, 10, 15 e 20.</p>
       </div>
     </div>
   </div>
@@ -1632,7 +1635,7 @@
         <div class="statline" style="margin-bottom:1rem;">
           <span>Grau 3</span><span>Custo: 9 PE</span><span>CD: 20</span>
         </div>
-        <p>Ao acertar, Jack pode selar temporariamente a técnica amaldiçoada principal do alvo — que não pode usá-la por 1d3 rodadas. Causa 3d8 de dano cortante.</p>
+        <p>Ao acertar, Brian pode selar temporariamente a técnica amaldiçoada principal do alvo — que não pode usá-la por 1d3 rodadas. Causa 3d8 de dano cortante.</p>
         <p><em>"O corte sela o destino amaldiçoado do inimigo, bloqueando sua arma secreta."</em></p>
       </div>
     </details>
@@ -1662,7 +1665,7 @@
         <div class="statline" style="margin-bottom:1rem;">
           <span>Grau 6</span><span>Custo: 20 PE</span><span>CD: 24</span>
         </div>
-        <p>Jack concentra toda a energia da Lâmina Invertida e de sua magia em um único corte: área esférica de 9m (igual a uma expansão completa). Todos os inimigos na área sofrem 6d10 de dano puro (ignora defesa e resistência), e todas as técnicas, buffs e barreiras dentro são imediatamente anuladas. Alvos que falharem no teste ficam incapazes de usar técnicas amaldiçoadas por 1 rodada.</p>
+        <p>Brian concentra toda a energia da Lâmina Invertida e de sua magia em um único corte: área esférica de 9m (igual a uma expansão completa). Todos os inimigos na área sofrem 6d10 de dano puro (ignora defesa e resistência), e todas as técnicas, buffs e barreiras dentro são imediatamente anuladas. Alvos que falharem no teste ficam incapazes de usar técnicas amaldiçoadas por 1 rodada.</p>
         <p><em>"O corte absoluto — o vazio consome a energia amaldiçoada, deixando apenas silêncio e dor."</em></p>
       </div>
     </details>
@@ -1672,8 +1675,8 @@
     <h4>Dicas de Uso Estratégico</h4>
     <div class="tip"><b>Golpe do Nada</b> — o anti-feitiço básico: sempre útil contra maldições menores ou buffs incômodos.</div>
     <div class="tip"><b>Corte do Destino</b> — perfeito contra chefes que dependem de uma única técnica: selar a "técnica principal" por 1–3 rodadas é decisivo.</div>
-    <div class="tip"><b>Ruptura das Maldições</b> — limpa grupos de inimigos buffados ou quebra expansões sem gastar a própria expansão de Jack.</div>
-    <div class="tip"><b>Corte Além da Realidade</b> — combinação perfeita com os portais de Jack: abrir um portal para cortar inimigos alinhados atrás de barreiras.</div>
+    <div class="tip"><b>Ruptura das Maldições</b> — limpa grupos de inimigos buffados ou quebra expansões sem gastar a própria expansão de Brian.</div>
+    <div class="tip"><b>Corte Além da Realidade</b> — combinação perfeita com os portais de Brian: abrir um portal para cortar inimigos alinhados atrás de barreiras.</div>
     <div class="tip"><b>Julgamento do Vazio</b> — o encerramento absoluto de um combate de alto nível.</div>
   </div>
 </section>
@@ -1683,7 +1686,7 @@
   <div class="section-head">
     <span class="eyebrow">VI · Progressão de Poder</span>
     <h2>Caminho do Poder</h2>
-    <p>A jornada de Jack, do mago versátil ao Feiticeiro Supremo do Destino, praticamente invencível dentro do seu próprio domínio.</p>
+    <p>A jornada de Brian, do mago versátil ao Feiticeiro Supremo do Destino, praticamente invencível dentro do seu próprio domínio.</p>
   </div>
 
   <div class="path-track">
@@ -1729,7 +1732,7 @@
         <dt>Feitiços</dt><dd>Manipulação de Realidade, Alteração da Realidade, Manipulação Temporal.</dd>
         <dt>Habilidades</dt><dd>Nível Perfeito II (+2 CD em feitiços de nível 4); duas armas definitivas — recomendado Manipulação Temporal e Realidade.</dd>
         <dt>Aptidões</dt><dd>Barreiras quase impenetráveis; combina aura elemental com paredes — flamejantes, elétricas, de gelo.</dd>
-        <dt>Estratégia</dt><dd>A Expansão de Jack se torna praticamente impossível de vencer: distorce o tempo para dar mais turnos ao grupo ou reverter erros.</dd>
+        <dt>Estratégia</dt><dd>A Expansão de Brian se torna praticamente impossível de vencer: distorce o tempo para dar mais turnos ao grupo ou reverter erros.</dd>
       </dl>
     </div>
 
@@ -1739,8 +1742,8 @@
       <dl>
         <dt>Feitiços definitivos</dt><dd>Manipulação Temporal (grau 5) — controla turnos, acelera envelhecimento, paralisa inimigos. Alteração da Realidade (grau 5) — molda o cenário, muda leis físicas.</dd>
         <dt>Habilidades</dt><dd>Nível Perfeito III (+2 CD em feitiços de nível 5); Afinidade com Técnica extra.</dd>
-        <dt>Domínio</dt><dd>O Trono dos Destinos se torna absoluto: qualquer feitiço de Jack tem efeito garantido, a menos que o inimigo tenha poder equivalente. Reset temporal 1x por combate, sem custo de PE.</dd>
-        <dt>Estratégia final</dt><dd>Jack é o anti-boss definitivo. Seus aliados lutam dentro da sua proteção; inimigos não escapam da prisão dimensional. Ele decide quando e como a luta termina.</dd>
+        <dt>Domínio</dt><dd>O Trono dos Destinos se torna absoluto: qualquer feitiço de Brian tem efeito garantido, a menos que o inimigo tenha poder equivalente. Reset temporal 1x por combate, sem custo de PE.</dd>
+        <dt>Estratégia final</dt><dd>Brian é o anti-boss definitivo. Seus aliados lutam dentro da sua proteção; inimigos não escapam da prisão dimensional. Ele decide quando e como a luta termina.</dd>
       </dl>
     </div>
   </div>
@@ -1754,7 +1757,7 @@
     <div class="combo-card"><span class="arrow">Aura Elemental + Absorção Elemental</span><p>Absorve dano elemental e o devolve com Magia Mística ou Portais.</p></div>
     <div class="combo-card"><span class="arrow">Teleporte + Clones</span><p>Mobilidade absurda, ideal para combate em equipe.</p></div>
     <div class="combo-card"><span class="arrow">Manipulação Temporal na Expansão</span><p>Praticamente "regrava" a luta.</p></div>
-    <div class="combo-card"><span class="arrow">Exorcismo + Anular Técnica</span><p>Inimigos que dependem de técnicas amaldiçoadas sofrem muito contra Jack.</p></div>
+    <div class="combo-card"><span class="arrow">Exorcismo + Anular Técnica</span><p>Inimigos que dependem de técnicas amaldiçoadas sofrem muito contra Brian.</p></div>
   </div>
 
   <div class="role-row">
@@ -1787,12 +1790,12 @@
 
     <div class="protocol-step">
       <span class="num">01</span><h4>Quebrar a autoconfiança dele</h4>
-      <p>Orgulho depende de ser "supremo". Jack usa a Manipulação da Realidade para reverter o espelho da soberba: cada feitiço ou habilidade do inimigo se volta contra si mesmo — enfraquecendo sua sensação de invencibilidade.</p>
+      <p>Orgulho depende de ser "supremo". Brian usa a Manipulação da Realidade para reverter o espelho da soberba: cada feitiço ou habilidade do inimigo se volta contra si mesmo — enfraquecendo sua sensação de invencibilidade.</p>
     </div>
 
     <div class="protocol-step">
       <span class="num">02</span><h4>Expansão de Domínio — Trono dos Destinos</h4>
-      <p>Dentro do domínio, Jack tem Controle Absoluto. Ele pode reverter ações para negar cada golpe de Orgulho, como se nunca tivesse acontecido — combinando isso com a Prisão Dimensional para restringir os movimentos e forçá-lo a lutar sob as regras de Jack.</p>
+      <p>Dentro do domínio, Brian tem Controle Absoluto. Ele pode reverter ações para negar cada golpe de Orgulho, como se nunca tivesse acontecido — combinando isso com a Prisão Dimensional para restringir os movimentos e forçá-lo a lutar sob as regras de Brian.</p>
     </div>
 
     <div class="protocol-step">
@@ -1807,200 +1810,24 @@
 
     <div class="protocol-step">
       <span class="num">⚔</span><h4>Combo Ofensivo — Corte da Eternidade</h4>
-      <p>Aura de Raio + Fogo + Sombra: Jack comprime toda a energia em um único corte inevitável (potencializado pelo talento Ataque Infalível). A Manipulação da Realidade força a jogada a ser um acerto crítico — atingindo Orgulho independente de defesa ou resistência.</p>
+      <p>Aura de Raio + Fogo + Sombra: Brian comprime toda a energia em um único corte inevitável (potencializado pelo talento Ataque Infalível). A Manipulação da Realidade força a jogada a ser um acerto crítico — atingindo Orgulho independente de defesa ou resistência.</p>
     </div>
 
     <div class="protocol-step">
       <span class="num">🛡</span><h4>Combo Defensivo — Eclipse Arcano</h4>
-      <p>Aura de Luz + Sombra simultaneamente: Jack cria um eclipse dentro da barreira. Toda habilidade de Orgulho dentro dessa área causa metade do dano e gasta o dobro de energia.</p>
+      <p>Aura de Luz + Sombra simultaneamente: Brian cria um eclipse dentro da barreira. Toda habilidade de Orgulho dentro dessa área causa metade do dano e gasta o dobro de energia.</p>
     </div>
 
     <div class="protocol-step">
       <span class="num">04</span><h4>Fraqueza do Orgulho</h4>
-      <p>Quanto mais poder ele concentra, mais vulnerável fica a redirecionamento. Se Jack usar Clones Ilusórios + Manipulação da Realidade, pode fazer Orgulho atacar a si mesmo.</p>
+      <p>Quanto mais poder ele concentra, mais vulnerável fica a redirecionamento. Se Brian usar Clones Ilusórios + Manipulação da Realidade, pode fazer Orgulho atacar a si mesmo.</p>
     </div>
   </div>
 </section>
 
-<!-- FEITICEIRA ESCARLATE -->
-<div class="reality-rift" aria-hidden="true">
-  <div class="rift-crack"></div>
-  <span class="rift-label">A ordem cede ao caos</span>
-</div>
-<section id="escarlate">
-  <div class="alice-backdrop" aria-hidden="true"></div>
-  <div class="section-head">
-    <span class="eyebrow">VIII · Companheira</span>
-    <h2>A Feiticeira Escarlate</h2>
-    <p>Onde o Trono dos Destinos termina, o Caos começa — e é ela quem completa Jack.</p>
-  </div>
-  <div class="companion">
-    <div class="companion-portrait alice-stage">
-      <img src="img-scarlart/alice.png" alt="A Feiticeira Escarlate, companheira de Jack Connor">
-    </div>
-    <div class="companion-text">
-      <span class="eyebrow">Registro Visual · Arquivo do Caos</span>
-      <h2>Vermelho contra Verde-esmeralda</h2>
-      <p>Alice Maximoff foi uma das poucas pessoas que atravessou o caminho de Jack antes de ele se tornar o Feiticeiro Supremo do Destino. Eles estudaram juntos na Escola das Artes Místicas, onde ambos foram despertados para poderes além do comum — e onde Jack encontrou, em Alice, a única alma capaz de desafiar sua lógica com uma força que parecia nascer do próprio caos.</p>
-      <p>Ela não era apenas uma estudante brilhante, nem uma simples companheira de treino. Alice carregava um dom raro: a capacidade de manipular o tecido da realidade através da magia do caos, transformando vontade, emoção e energia em força bruta e beleza destrutiva. Seus feitiços não obedeciam à mesma estrutura dos de Jack; eles surgiam como tempestades, como uma linguagem antiga que respondia ao impulso e à intenção.</p>
-      <p>O vínculo entre os dois começou como afinidade, tornou-se amizade e, por um tempo, quase se transformou em algo mais profundo. Mas a vida exigiu um preço: sua mestra, a figura que guiava sua formação, precisou se mudar de cidade, e Alice foi obrigada a acompanhá-la. Essa separação marcou a primeira grande ruptura em sua trajetória, e também o início de uma jornada solitária, onde ela aprendeu a confiar cada vez mais em sua própria magia.</p>
-      <p>Na prática, Alice era a contraparte viva de Jack: enquanto ele dominava o cálculo, a precisão e o controle, ela representava a explosão, a vontade irrestrita e a capacidade de reescrever o impossível. Entre os dois, o conflito e a complementaridade se tornaram inseparáveis — e foi justamente essa dualidade que fez deles dois dos maiores feiticeiros do mundo, capazes de superar qualquer adversário que se aproximasse do auge do poder.</p>
-      <div class="companion-note">
-        REGISTRO ARCANO: Alice Maximoff foi treinada ao lado de Jack, desenvolveu sua própria linhagem de magia do caos e tornou-se uma das figuras mais poderosas da história mística. Sua essência é o equilíbrio entre destruição e criação — um ser capaz de transformar o caos em realidade.
-      </div>
-      <div class="chaos-grimoire">
-        <div class="conjuration-stage" aria-live="off">
-          <div class="conjuration-runes" aria-hidden="true">✦ ᚱ ◇ ᛟ ✧ ᚨ ◇ ᛞ ✦</div>
-          <div class="chaos-mist" aria-hidden="true"></div>
-          <figure class="conjured-vision">
-          <img src="img-scarlart/alice.png" alt="Feiticeira Escarlate em visão clássica">
-            <figcaption>Visão Clássica</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-          <img src="img-scarlart/wanda.jpg" alt="Feiticeira Escarlate em nova ilustração">
-            <figcaption>Presença Arcana</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-          <img src="img-scarlart/scarlat.jpg" alt="Feiticeira Escarlate em pose mística">
-            <figcaption>Caos Escarlate</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-          <img src="img-scarlart/max.jpg" alt="Feiticeira Escarlate em versão alternativa">
-            <figcaption>Variação Etérea</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/alicemaximoff.png" alt="Alice Maximoff envolvida pela Magia do Caos">
-            <figcaption>Herdeira do Caos</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/alicescarlat.png" alt="Alice em sua manifestação escarlate">
-            <figcaption>Manifestação Escarlate</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/caos.png" alt="Alice conjurando energia caótica">
-            <figcaption>Energia do Caos</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/casa.png" alt="Alice em uma visão além da batalha">
-            <figcaption>Realidade Desejada</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/casa1.png" alt="Alice atravessando uma realidade alternativa">
-            <figcaption>Lar entre Realidades</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/magic.png" alt="Alice dominando uma corrente de magia escarlate">
-            <figcaption>Corrente Escarlate</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/magic1.png" alt="Magia de Alice expandindo-se ao seu redor">
-            <figcaption>Expansão do Hex</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/magicalice.png" alt="Alice moldando a realidade com as mãos">
-            <figcaption>Feitiço de Alice</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/maximoff.png" alt="Retrato arcano de Alice Maximoff">
-            <figcaption>Sangue Maximoff</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/maximoffalice.png" alt="Alice Maximoff em ascensão mística">
-            <figcaption>Ascensão Maximoff</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/maximoffalice2.png" alt="Alice Maximoff cercada por poder escarlate">
-            <figcaption>Vontade Absoluta</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/scarlatlice.png" alt="Alice como a Feiticeira Escarlate">
-            <figcaption>A Feiticeira</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/tiara.png" alt="Alice usando a tiara da Feiticeira Escarlate">
-            <figcaption>Coroa do Caos</figcaption>
-          </figure>
-          <figure class="conjured-vision">
-            <img src="img-scarlart/tiara1.png" alt="A tiara escarlate como símbolo do poder de Alice">
-            <figcaption>Ícone Escarlate</figcaption>
-          </figure>
-        </div>
-        <button class="cauldron-trigger" type="button" aria-label="Abrir o grimório e conjurar a primeira visão" aria-controls="chaos-vision-status">
-          <span class="grimoire-icon" aria-hidden="true"></span>
-          <span class="trigger-copy">Abrir o grimório</span>
-          <span class="sigil" aria-hidden="true">✦</span>
-        </button>
-        <p class="conjuration-status" id="chaos-vision-status">Toque no grimório para iniciar a conjuração</p>
-      </div>
-    </div>
-  </div>
+<section class="scarlet-door" aria-label="Atravessar para a realidade escarlate">
+  <a class="scarlet-door-link" href="feiticeira-escarlate.html">Feiticeira Escarlate</a>
 </section>
-
-<section id="alice-dossier">
-  <div class="section-head">
-    <span class="eyebrow">IX · Dossiê Arcano</span>
-    <h2>Habilidades da Feiticeira Escarlate</h2>
-    <p>Alice Maximoff não é apenas uma conjuradora poderosa. Ela é uma força viva de caos, capaz de reescrever o campo de batalha com magia imprevisível e devastadora.</p>
-  </div>
-
-  <div class="path-track">
-    <div class="path-tier">
-      <span class="tier-range">Nível Inicial</span>
-      <h3>O Despertar do Caos</h3>
-      <dl>
-        <dt>Feitiços</dt><dd>Manipulação de energia, projeção de escudo, explosões de mana, teleporte curto.</dd>
-        <dt>Talento</dt><dd>Instinto Arcano — reação rápida e improviso mágico.</dd>
-        <dt>Aptidões</dt><dd>Forma de proteção, manipulação de campos de força, resistência ao impacto místico.</dd>
-        <dt>Estratégia</dt><dd>Ataca com instabilidade controlada e cria brechas para o grupo.</dd>
-      </dl>
-    </div>
-
-    <div class="path-tier scarlet-tier">
-      <span class="tier-range">Nível Intermediário</span>
-      <h3>O Vórtice da Realidade</h3>
-      <dl>
-        <dt>Feitiços</dt><dd>Criação de redemoinhos de caos, barreiras de energia, feitiços de desordem e reconfiguração do campo.</dd>
-        <dt>Habilidades</dt><dd>Reversão de energia, amplificação do dano, manipulação da gravidade de curto alcance.</dd>
-        <dt>Aptidões</dt><dd>Conjuração explosiva, explosões de choque, alteração de trajetórias físicas.</dd>
-        <dt>Estratégia</dt><dd>Desorienta o inimigo e transforma o espaço em um ambiente hostil.</dd>
-      </dl>
-    </div>
-
-    <div class="path-tier scarlet-tier">
-      <span class="tier-range">Nível Superior</span>
-      <h3>A Magia do Caos Absoluto</h3>
-      <dl>
-        <dt>Feitiços</dt><dd>Manipulação da realidade por vontade, criação de ilusões ofensivas, distorção do espaço, rajadas de caos.</dd>
-        <dt>Habilidades</dt><dd>Ruptura de barreiras, anulação temporária de feitiços, explosões de energia de curto alcance.</dd>
-        <dt>Aptidões</dt><dd>Domínio sobre o caos, energia reativa, defesa de emergência e reconfiguração instantânea.</dd>
-        <dt>Estratégia</dt><dd>Ela não luta como quem segue regras; ela luta como quem reescreve o próprio combate.</dd>
-      </dl>
-    </div>
-  </div>
-
-  <div class="combo-grid">
-    <div class="combo-card scarlet-card"><span class="arrow">Caos + Escudo</span><p>Cria um campo de proteção que reage ao ataque, devolvendo impacto em forma de explosão arcana.</p></div>
-    <div class="combo-card scarlet-card"><span class="arrow">Redemoinho + Ilusão</span><p>Gera confusão visual e desloca a percepção do inimigo, abrindo espaço para um golpe devastador.</p></div>
-    <div class="combo-card scarlet-card"><span class="arrow">Energia + Teleporte</span><p>Permite que ela se desloque rapidamente enquanto arremessa feitiços em sequência.</p></div>
-    <div class="combo-card scarlet-card"><span class="arrow">Magia do Caos + Ruptura</span><p>Rompe defesas e desestabiliza o cenário, tornando a luta imprevisível.</p></div>
-  </div>
-
-  <div class="role-row">
-    <div class="role-card scarlet-role">
-      <h4>Destrução Rápida</h4>
-      <p>Ataca com explosões de energia e pressão mística.</p>
-    </div>
-    <div class="role-card scarlet-role">
-      <h4>Controle de Campo</h4>
-      <p>Manipula a área de combate com caos e instabilidade.</p>
-    </div>
-    <div class="role-card scarlet-role">
-      <h4>Contraponto de Jack</h4>
-      <p>Enquanto Jack controla, ela redefine — e essa diferença faz dela uma peça única.</p>
-    </div>
-  </div>
-</section>
-
 <footer>
   Arquivo dos Destinos · Personagem original de RPG · <a href="index.html">← Voltar à galeria</a>
 </footer>
@@ -2009,14 +1836,6 @@
 <script>
 const cursor = document.querySelector('.magic-cursor');
 document.body.classList.add('theme-jack');
-
-const scarletCards = document.querySelectorAll('.scarlet-tier, .scarlet-card, .scarlet-role');
-const scarletObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) entry.target.classList.add('is-active');
-  });
-}, { threshold: 0.25 });
-scarletCards.forEach((card) => scarletObserver.observe(card));
 
 function applySectionTheme(section) {
   const theme = section?.dataset?.theme === 'scarlet' ? 'scarlet' : 'jack';
@@ -2089,14 +1908,14 @@ const sectionObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('section').forEach((section) => {
   section.classList.add('reveal-section');
-  section.dataset.theme = ['escarlate', 'alice-dossier'].includes(section.id) ? 'scarlet' : 'jack';
+  section.dataset.theme = 'jack';
   sectionObserver.observe(section);
 });
 
 applySectionTheme(document.querySelector('section.hero'));
 
-const escarlateSection = document.getElementById('escarlate');
-if (escarlateSection) {
+const scarletDoorLink = document.querySelector('.scarlet-door-link');
+if (scarletDoorLink) {
   const transitionOverlay = document.createElement('div');
   transitionOverlay.className = 'magic-transition';
   transitionOverlay.innerHTML = '<i></i><b class="reality-lens"></b><b class="reality-slice slice-one"></b><b class="reality-slice slice-two"></b><b class="reality-slice slice-three"></b><span>A realidade está sendo reescrita</span>';
@@ -2139,26 +1958,22 @@ if (escarlateSection) {
   `;
   document.head.appendChild(style);
 
-  const revealTransition = () => {
+  let transitionStarted = false;
+  scarletDoorLink.addEventListener('click', (event) => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (transitionStarted) return;
+    transitionStarted = true;
+    scarletDoorLink.setAttribute('aria-disabled', 'true');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      window.location.assign(scarletDoorLink.href);
+      return;
+    }
     document.body.classList.add('reality-warp');
     transitionOverlay.classList.add('active');
-    setTimeout(() => {
-      transitionOverlay.classList.remove('active');
-      document.body.classList.remove('reality-warp');
-    }, 1450);
-  };
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        revealTransition();
-        observer.disconnect();
-      }
-    });
-  }, { threshold: 0.25 });
-  observer.observe(document.querySelector('.reality-rift') || escarlateSection);
+    window.setTimeout(() => window.location.assign(scarletDoorLink.href), 1150);
+  });
 }
-
 window.addEventListener('mousemove', (event) => {
   cursor.style.left = `${event.clientX}px`;
   cursor.style.top = `${event.clientY}px`;
@@ -2367,3 +2182,4 @@ tick();
 </script>
 </body>
 </html>
+
