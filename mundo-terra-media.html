@@ -1,1 +1,126 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Terra-média — Guardiões do Destino</title><link rel="stylesheet" href="worlds.css"></head><body><main class="realm terra"><a class="back" href="index.html">← Nexo das realidades</a><i class="gate-ring" aria-hidden="true"></i><div class="world-copy"><section class="lore"><small>Realidade 02 · O Oeste</small><h1>Terra<span>Média</span></h1><p>Folhas douradas atravessam ruínas antigas. Entre Valinor, a Floresta Negra e as montanhas, um senhor dos elementos e uma arqueira élfica mantêm vivo um juramento que atravessou eras.</p><div class="realm-tags"><span>Valinor</span><span>Runas élficas</span><span>Floresta Negra</span></div></section><a class="duo" href="noada.html"><span class="duo-copy"><small>O juramento élfico</small><strong>Noada &amp; Eira Elenwë</strong><span>Abrir a crônica dos personagens →</span></span></a></div></main></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07100d">
+  <meta name="description" content="Atravesse a Terra-média e conheça o juramento de Noada e Eira Elenwë.">
+  <title>O Juramento Élfico — Terra-média | Guardiões do Destino</title>
+  <link rel="stylesheet" href="worlds.css">
+  <link rel="stylesheet" href="terra-media.css">
+</head>
+<body>
+  <main class="realm terra elven-realm">
+    <div class="elven-atmosphere" aria-hidden="true">
+      <div class="elven-motes">
+        <i>❧</i><i>✦</i><i>❧</i><i>✧</i><i>❧</i><i>✦</i><i>❧</i><i>✧</i>
+        <i>❧</i><i>✦</i><i>❧</i><i>✧</i><i>❧</i><i>✦</i><i>❧</i><i>✧</i>
+      </div>
+      <div class="elven-rune-wheel"><span>ᚾ · ᛖ · ᛚ · ᚹ · ᛟ · ᚦ · ᚨ · ᛞ</span></div>
+    </div>
+
+    <a class="back" href="index.html">← Nexo das realidades</a>
+    <i class="gate-ring" aria-hidden="true"></i>
+    <div class="elven-cursor" id="elvenCursor" aria-hidden="true">
+      <i class="cursor-orbit"></i>
+      <i class="cursor-center"></i>
+      <span>✧</span>
+    </div>
+
+    <div class="world-copy">
+      <section class="lore" aria-labelledby="world-title">
+        <small>Realidade 02 · Terra-média &amp; Valinor</small>
+        <h1 id="world-title">O Juramento<span>Élfico</span></h1>
+        <p>
+          Quando a sombra de Sauron desperta outra vez, Noada deixa a luz de
+          Valinor e cruza o mar rumo à Terra-média. Do outro lado, Eira Elenwë
+          permanece como a estrela que guia seu caminho de volta para casa.
+        </p>
+
+        <div class="realm-tags" aria-label="Lugares e símbolos desta jornada">
+          <span>Valinor</span>
+          <span>Floresta Negra</span>
+          <span>Runas élficas</span>
+        </div>
+
+        <ol class="oath-route" aria-label="O caminho do juramento">
+          <li><small>Partida</small><strong>Valinor</strong></li>
+          <li><small>Chamado</small><strong>Terra-média</strong></li>
+          <li><small>Promessa</small><strong>Reencontro</strong></li>
+        </ol>
+      </section>
+
+      <a class="duo" href="noada.html" aria-label="Abrir a crônica de Noada e Eira Elenwë">
+        <span class="portal-seal" aria-hidden="true">ᚾ</span>
+        <span class="duo-copy">
+          <small>Uma promessa entre duas eras</small>
+          <strong>Noada &amp; Eira Elenwë</strong>
+          <span>Entrar na crônica dos personagens <i aria-hidden="true">→</i></span>
+        </span>
+      </a>
+    </div>
+
+    <footer class="elven-footer">
+      <span>O Oeste ainda se lembra.</span>
+      <a href="#world-title">Terra-média · Realidade 02</a>
+    </footer>
+  </main>
+
+  <script>
+    (() => {
+      const realm = document.querySelector(".elven-realm");
+      const cursor = document.querySelector("#elvenCursor");
+      const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      if (!realm || !cursor || !finePointer || reducedMotion) return;
+
+      const createSpark = (x, y) => {
+        const spark = document.createElement("i");
+        spark.className = "elven-spark";
+        spark.textContent = Math.random() > 0.5 ? "✧" : "✦";
+        spark.style.left = x + "px";
+        spark.style.top = y + "px";
+        spark.style.setProperty("--drift", (Math.random() - 0.5) * 48 + "px");
+        document.body.appendChild(spark);
+        spark.addEventListener("animationend", () => spark.remove(), { once: true });
+      };
+
+      window.addEventListener("pointermove", (event) => {
+        if (event.pointerType !== "mouse" && event.pointerType !== "pen") return;
+        document.documentElement.style.setProperty("--cursor-x", event.clientX + "px");
+        document.documentElement.style.setProperty("--cursor-y", event.clientY + "px");
+        realm.classList.add("has-elven-cursor");
+        cursor.classList.add("visible");
+
+        if (Math.random() > 0.68) createSpark(event.clientX, event.clientY);
+      }, { passive: true });
+
+      document.addEventListener("pointerover", (event) => {
+        if (event.target.closest("a, button, [role='button']")) cursor.classList.add("charged");
+      });
+
+      document.addEventListener("pointerout", (event) => {
+        if (
+          event.target.closest("a, button, [role='button']") &&
+          !event.relatedTarget?.closest?.("a, button, [role='button']")
+        ) cursor.classList.remove("charged");
+      });
+
+      window.addEventListener("pointerdown", (event) => {
+        if (event.pointerType !== "mouse" && event.pointerType !== "pen") return;
+        for (let spark = 0; spark < 8; spark++) createSpark(event.clientX, event.clientY);
+        cursor.classList.add("charged");
+        window.setTimeout(() => cursor.classList.remove("charged"), 480);
+      }, { passive: true });
+
+      window.addEventListener("mouseout", (event) => {
+        if (!event.relatedTarget) {
+          cursor.classList.remove("visible", "charged");
+          realm.classList.remove("has-elven-cursor");
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
