@@ -97,23 +97,16 @@ a { color: inherit; }
 .character-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: stretch; gap: clamp(1.15rem,2.3vw,2rem); }
 .character-card { min-width: 0; overflow: hidden; border: 1px solid rgba(222,214,211,.15); background: #0b0b0d; box-shadow: 0 22px 70px rgba(0,0,0,.2); }
 .character-portrait { position: relative; display: flex; height: clamp(260px,34vw,410px); align-items: flex-start; overflow: hidden; margin: 0; background: #09090b; }
-.character-portrait > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 32%; filter: saturate(.82) brightness(.77); transition: filter .6s,transform 1s; }
+.character-portrait > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; filter: saturate(.82) brightness(.77); transition: filter .6s,transform 1s; }
 .character-card:hover .character-portrait > img { filter: saturate(.95) brightness(.9); transform: scale(1.035); }
 .portrait-index { position: absolute; z-index: 2; top: 1rem; left: 1rem; padding: .48rem .6rem; border: 1px solid rgba(255,255,255,.2); background: rgba(7,7,8,.58); color: rgba(255,255,255,.8); text-transform: uppercase; letter-spacing: .12em; font: 500 .49rem var(--mono); backdrop-filter: blur(8px); }
 .portrait-index i { color: var(--red-bright); font-style: normal; }
 .portrait-gradient { position: absolute; inset: 25% 0 0; background: linear-gradient(180deg,transparent,rgba(8,8,9,.25) 55%,#0b0b0d); pointer-events: none; }
-.bitlord-portrait { align-items: stretch; justify-content: center; background: radial-gradient(ellipse at 50% 56%,rgba(34,91,117,.26),transparent 38%),linear-gradient(140deg,#111419,#08090d 55%,#130b12); }
-.bitlord-portrait::before, .bitlord-portrait::after { position: absolute; inset: 0; content: ""; pointer-events: none; }
-.bitlord-portrait::before { opacity: .38; background: repeating-linear-gradient(0deg,transparent 0 6px,rgba(94,203,229,.09) 7px,transparent 8px),linear-gradient(90deg,transparent 13%,rgba(84,192,218,.18) 13.1%,transparent 13.3%,transparent 82%,rgba(194,69,98,.18) 82.1%,transparent 82.3%); }
-.bitlord-portrait::after { inset: 15% 8%; border: 1px solid rgba(103,198,221,.2); clip-path: polygon(0 0,100% 0,100% 78%,82% 100%,0 100%); }
-.bitlord-code { position: absolute; z-index: 1; color: rgba(126,217,232,.33); font: 500 .53rem/1.8 var(--mono); letter-spacing: .16em; }
-.bitlord-code-top { top: 25%; left: 50%; width: 100%; transform: translateX(-50%); text-align: center; }
-.bitlord-core { position: relative; z-index: 2; display: grid; width: clamp(110px,15vw,176px); aspect-ratio: 1; align-self: center; place-items: center; border: 1px solid rgba(114,215,232,.48); border-radius: 50%; background: radial-gradient(circle,rgba(60,141,163,.18),rgba(7,10,14,.22) 70%); color: #b9f3ff; font: 500 clamp(2rem,4vw,3.6rem) var(--mono); text-shadow: 0 0 25px rgba(78,220,247,.58); box-shadow: 0 0 45px rgba(56,183,212,.12),inset 0 0 36px rgba(56,183,212,.12); }
-.bitlord-rings { position: absolute; z-index: 1; top: 50%; left: 50%; width: clamp(170px,24vw,270px); aspect-ratio: 1; transform: translate(-50%,-50%); border: 1px solid rgba(100,211,231,.17); border-radius: 50%; }
-.bitlord-rings i { position: absolute; inset: 12%; border: 1px solid rgba(100,211,231,.15); border-radius: 50%; transform: rotate(27deg) scaleX(.82); }
-.bitlord-rings i:nth-child(2) { inset: -9%; transform: rotate(-37deg) scaleX(.67); border-color: rgba(198,76,102,.2); }
-.bitlord-rings i:nth-child(3) { inset: 23%; border-style: dashed; }
-.bitlord-status { position: absolute; z-index: 3; bottom: 18%; color: rgba(167,227,237,.62); text-transform: uppercase; letter-spacing: .22em; font: 500 .48rem var(--mono); }
+.bitlord-portrait { display: block; background: #081014; }
+.bitlord-portrait > img { object-position: 48% 42%; filter: saturate(.82) brightness(.74); }
+.character-card-lucas:hover .bitlord-portrait > img { filter: saturate(1) brightness(.9); transform: scale(1.035); }
+.bitlord-portrait .portrait-gradient { background: linear-gradient(180deg,transparent 40%,rgba(5,9,11,.86)); }
+.bitlord-status { position: absolute; z-index: 3; right: 1rem; bottom: 1rem; padding: .46rem .58rem; border: 1px solid rgba(120,201,217,.35); background: rgba(3,11,14,.65); color: rgba(190,241,247,.8); text-transform: uppercase; letter-spacing: .16em; font: 500 .46rem var(--mono); }
 .character-body { padding: clamp(1.25rem,2.5vw,2rem); }
 .character-role { margin: 0 0 .55rem; color: var(--red-bright); text-transform: uppercase; letter-spacing: .11em; font: 500 .52rem/1.7 var(--mono); }
 .character-card-lucas .character-role { color: #78c9d9; }
@@ -216,4 +209,3 @@ a { color: inherit; }
   .content-warning { font-size: .43rem; }
   .scroll-cue { bottom: .55rem; }
 }
-

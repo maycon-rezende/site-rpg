@@ -1,0 +1,18 @@
+:root{--accent:#39d8ad;--accent2:#b2ffe6;--line:rgba(57,216,173,.25)}
+body{--final-image:url('img-lucas/lucas-damaceno-robot.jpg')}
+.hero>img{object-position:50% 40%;filter:saturate(.85) brightness(.7)}
+.lucas-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.35rem}
+.lucas-tags span{padding:.48rem .7rem;border:1px solid rgba(57,216,173,.34);color:#9ff3d5;text-transform:uppercase;letter-spacing:.12em;font:500 .52rem/1.4 'JetBrains Mono',monospace;background:rgba(4,18,16,.5)}
+.character-note{max-width:72ch;margin:1.25rem auto 0;padding:.9rem 1rem;border-left:2px solid var(--accent);background:rgba(57,216,173,.06);color:#b6c6c1;font:italic 400 1rem/1.5 'Spectral',serif}
+.evolution-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.evolution-figure{min-width:0;margin:0;overflow:hidden;border:1px solid rgba(57,216,173,.22);background:linear-gradient(145deg,rgba(25,51,48,.36),rgba(5,8,10,.95))}
+.evolution-figure>img{display:block;width:100%;height:clamp(280px,38vw,480px);object-fit:cover;background:#050809;filter:saturate(.85) brightness(.78);transition:filter .5s,transform .8s}
+.evolution-figure:hover>img{filter:saturate(1) brightness(.94);transform:scale(1.025)}
+.evolution-reference>img{object-position:center 34%}
+.evolution-robot>img{object-fit:contain;object-position:center center;background:radial-gradient(ellipse at center,#0a2527,#050809 72%)}
+.evolution-figure figcaption{padding:1.2rem 1.35rem 1.45rem}
+.evolution-figure figcaption>span{color:var(--accent);text-transform:uppercase;letter-spacing:.16em;font:500 .5rem/1.6 'JetBrains Mono',monospace}
+.evolution-figure h3{margin:.45rem 0;color:#e9f2ef;font:500 clamp(1.35rem,2.4vw,2rem)/1.1 'Cinzel',serif}
+.evolution-figure p{max-width:48ch;margin:0;color:#b3bfbc;font:400 1.05rem/1.5 'Spectral',serif}
+@media(max-width:760px){.evolution-gallery{grid-template-columns:1fr}.evolution-figure>img{height:clamp(300px,72vw,520px)}}
+@media(prefers-reduced-motion:reduce){.evolution-figure>img{transition:none}.evolution-figure:hover>img{transform:none}}
