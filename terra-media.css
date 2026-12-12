@@ -113,3 +113,39 @@
 @media(max-width:360px){.hero-copy h1{font-size:2.9rem}.hero-portrait figcaption strong{font-size:.9rem}.hero-places{font-size:.39rem}}
 @media(pointer:coarse){.elven-cursor{display:none}.elven-motes i:nth-child(n+11){display:none}.elven-rune-wheel{opacity:.5}}
 @media(prefers-reduced-motion:reduce){.elven-atmosphere{display:none}.elven-realm::before,.elven-realm .gate-ring,.elven-realm .gate-ring::before,.elven-realm .gate-ring::after{animation:none}.elven-realm .gate-ring{opacity:.16;transform:translateY(-50%) scale(1)}.hero-portrait img,.hero-cta,.elven-cursor{transition:none}.hero-portrait:hover img,.hero-cta:hover{transform:none}.elven-cursor,.elven-spark{display:none}}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1rem;margin-top:.1rem}
+.hero-actions .hero-cta{margin-top:1.65rem}
+.hero-secondary{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.65rem;color:#c7d7c3;font:500 .54rem 'JetBrains Mono',monospace;letter-spacing:.11em;text-decoration:none;text-transform:uppercase}
+.hero-secondary span{color:var(--gold)}
+.hero-secondary:hover,.hero-secondary:focus-visible{color:#fff0c4}
+.allies-section{border-top:1px solid rgba(146,193,157,.2);background:radial-gradient(ellipse at 12% 30%,rgba(87,148,110,.08),transparent 42%)}
+.ally-dossiers{display:grid;gap:1.2rem}
+.ally-dossier{grid-template-columns:minmax(220px,.62fr) minmax(0,1.38fr);border-color:rgba(153,190,157,.26);background:linear-gradient(125deg,rgba(8,20,15,.94),rgba(9,15,17,.9))}
+.ally-dossier .ally-image{height:clamp(340px,36vw,470px);min-height:340px;border-color:rgba(153,190,157,.42)}
+.ally-dossier .ally-image img{object-position:center 20%}
+.ally-dossier .image-index{color:#b9d8b9}
+.lyra-ally{border-color:rgba(176,197,213,.28);background:linear-gradient(125deg,rgba(9,19,20,.94),rgba(9,14,20,.9))}
+.lyra-ally .ally-image{border-color:rgba(176,197,213,.46)}
+.lyra-ally .image-index,.lyra-ally .character-title{color:#c1d8df}
+.lyra-ally .ability-list li{border-color:rgba(176,197,213,.3);color:#c1d8df}
+.lyra-ally .relic-list dt,.lyra-ally .dossier-link{color:#c5dce2}
+.ally-bond{max-width:850px;margin:2rem auto 0;padding:1.2rem 1.4rem;border-left:2px solid var(--gold);background:linear-gradient(100deg,rgba(215,183,101,.09),rgba(95,143,107,.06));text-align:center}
+.ally-bond .section-kicker{margin-bottom:.5rem}
+.ally-bond>p:last-child{margin:0;color:#d3d9ce;font:italic 500 1.08rem/1.7 'Cormorant Garamond',serif}
+.ally-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.2rem}
+.ally-memory{position:relative;min-width:0;aspect-ratio:16/9;margin:0;overflow:hidden;border:1px solid rgba(230,205,140,.28);background:#07100d}
+.ally-memory::after{content:'';position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(3,8,6,.82))}
+.ally-memory img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 28%;filter:brightness(.84) saturate(.88);transition:transform .7s,filter .5s}
+.ally-memory:hover img{transform:scale(1.035);filter:brightness(.98) saturate(1)}
+.ally-memory figcaption{position:absolute;z-index:1;right:1rem;bottom:.8rem;left:1rem;color:#f0e5c8;font:500 .53rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 2px 10px #000}
+@media(max-width:900px){.ally-dossier{grid-template-columns:minmax(190px,.72fr) minmax(0,1.28fr)}}
+@media(max-width:620px){.hero-actions{gap:.25rem .9rem}.hero-secondary{margin-top:1rem}.ally-dossier{grid-template-columns:1fr}.ally-dossier .ally-image{height:clamp(340px,112vw,470px)}.ally-gallery{grid-template-columns:1fr}.ally-memory{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.ally-memory img{transition:none}.ally-memory:hover img{transform:none}}
+
+.video-section{border-top:1px solid rgba(230,205,140,.14);background:radial-gradient(ellipse at 50% 0,rgba(113,160,126,.09),transparent 58%)}
+.story-video{width:min(720px,100%);margin:0 auto;overflow:hidden;border:1px solid rgba(230,205,140,.38);background:rgba(4,9,8,.9);box-shadow:0 24px 65px rgba(0,0,0,.48),0 0 34px rgba(117,198,143,.09)}
+.story-video video{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#07100d}
+.story-video figcaption{display:grid;gap:.38rem;padding:1rem 1.2rem;color:#e5e6d9;font:italic 500 1rem 'Cormorant Garamond',serif}
+.video-duration{color:#d8c78f;font:500 .5rem 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase}
+@media(max-width:620px){.story-video figcaption{padding:.8rem}.story-video{width:100%}}
+
