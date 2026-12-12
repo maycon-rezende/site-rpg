@@ -61,7 +61,7 @@ footer{padding:2.5rem 1rem 3.5rem;border-top:1px solid var(--line);color:var(--m
 @media(max-width:640px){nav{padding:.8rem}nav .brand{font-size:.58rem;letter-spacing:.06em}nav .back{font-size:.56rem;padding:.4rem .45rem}section{padding:4.5rem 1rem 3.5rem}.section-head h1,.section-head h1,.section-head h2{font-size:clamp(2rem,11vw,3rem)}.companion-text h2{font-size:1.8rem}.combo-grid{grid-template-columns:1fr}.path-tier dl{grid-template-columns:1fr;gap:.25rem}.path-tier dd{margin-bottom:.5rem}.conjuration-stage{min-height:440px}.conjuration-runes{font-size:.8rem;letter-spacing:.8rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
-.scarlet-veil{position:fixed;inset:0;z-index:9;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen;opacity:.58}
+.scarlet-veil{position:fixed;inset:0;z-index:9;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen;opacity:.9}
 .scarlet-cursor{position:fixed;left:0;top:0;z-index:40;width:38px;height:38px;pointer-events:none;opacity:0;mix-blend-mode:screen;transform:translate3d(var(--cursor-x,-100px),var(--cursor-y,-100px),0) translate(-50%,-50%);transition:opacity .18s ease,width .25s ease,height .25s ease}
 .scarlet-cursor.is-visible{opacity:1}
 .scarlet-cursor::before{content:'';position:absolute;inset:2px;border:1px solid rgba(255,102,135,.8);border-radius:50%;background:radial-gradient(circle,rgba(255,70,110,.16),transparent 68%);box-shadow:0 0 15px rgba(255,49,94,.48),inset 0 0 10px rgba(255,49,94,.24);animation:scarletPulse 2.4s ease-in-out infinite}
@@ -71,6 +71,7 @@ footer{padding:2.5rem 1rem 3.5rem;border-top:1px solid var(--line);color:var(--m
 .scarlet-cursor.is-interactive{width:48px;height:48px}
 .scarlet-cursor.is-interactive::before{border-color:#ffd1dc;box-shadow:0 0 22px rgba(255,49,94,.8),inset 0 0 14px rgba(255,49,94,.4)}
 .scarlet-cursor.is-casting .cursor-orbit{animation-duration:1.1s;border-color:#fff0f3}
+@media(hover:hover) and (pointer:fine){body.has-scarlet-cursor,body.has-scarlet-cursor *{cursor:none!important}}
 @keyframes scarletOrbit{to{transform:rotate(360deg)}}
 @keyframes scarletPulse{50%{opacity:.5;transform:scale(.82);box-shadow:0 0 24px rgba(255,49,94,.72),inset 0 0 14px rgba(255,49,94,.38)}}
 ::selection{background:rgba(194,58,94,.72);color:#fff7f8}
@@ -313,24 +314,24 @@ if(!scarletMotionPreference.matches){
  document.body.appendChild(veil);
  const context=veil.getContext('2d');
  const motes=[],sparks=[];
- let viewWidth=window.innerWidth,viewHeight=window.innerHeight,scale=1,animationFrame=0,lastPointer=null;
- const moteCount=viewWidth<700?30:54;
+ let viewWidth=window.innerWidth,viewHeight=window.innerHeight,scale=1,animationFrame=0;
+ const moteCount=viewWidth<700?42:78;
  const random=(min,max)=>Math.random()*(max-min)+min;
  const resizeVeil=()=>{
   viewWidth=window.innerWidth;viewHeight=window.innerHeight;scale=Math.min(window.devicePixelRatio||1,1.5);
   veil.width=Math.round(viewWidth*scale);veil.height=Math.round(viewHeight*scale);
   context.setTransform(scale,0,0,scale,0,0);
  };
- const makeMote=()=>({x:random(0,viewWidth),y:random(0,viewHeight),drift:random(-.16,.16),rise:random(.12,.42),radius:random(.7,2.1),phase:random(0,Math.PI*2),warm:Math.random()>.32});
+ const makeMote=()=>({x:random(0,viewWidth),y:random(0,viewHeight),drift:random(-.18,.18),rise:random(.15,.5),radius:random(1,2.8),phase:random(0,Math.PI*2),warm:Math.random()>.28});
  resizeVeil();
  for(let i=0;i<moteCount;i++)motes.push(makeMote());
  window.addEventListener('resize',resizeVeil,{passive:true});
  const burst=(x,y,count)=>{
   for(let i=0;i<count;i++){
-   const angle=random(0,Math.PI*2),speed=random(.45,2.5),life=random(22,46);
-   sparks.push({x,y,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed,life,maxLife:life,radius:random(.8,2.2),color:Math.random()>.35?'255,75,115':'255,215,225'});
+   const angle=random(0,Math.PI*2),speed=random(.8,3.2),life=random(24,52);
+   sparks.push({x,y,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed,life,maxLife:life,radius:random(1.2,2.8),color:Math.random()>.3?'255,67,111':'255,220,230'});
   }
-  if(sparks.length>120)sparks.splice(0,sparks.length-120);
+  if(sparks.length>140)sparks.splice(0,sparks.length-140);
  };
  const renderVeil=()=>{
   context.clearRect(0,0,viewWidth,viewHeight);
@@ -338,17 +339,16 @@ if(!scarletMotionPreference.matches){
    mote.x+=mote.drift;mote.y-=mote.rise;mote.phase+=.025;
    if(mote.y<-8){mote.y=viewHeight+8;mote.x=random(0,viewWidth)}
    if(mote.x<-8)mote.x=viewWidth+8;if(mote.x>viewWidth+8)mote.x=-8;
-   const alpha=(.1+.16*(.5+.5*Math.sin(mote.phase)));
-   context.globalAlpha=alpha;
+   context.globalAlpha=.18+.29*(.5+.5*Math.sin(mote.phase));
    context.fillStyle=mote.warm?'#ff5478':'#ffd1dc';
-   context.shadowColor=mote.warm?'#ff315e':'#ff9caf';context.shadowBlur=mote.radius*6;
+   context.shadowColor=mote.warm?'#ff315e':'#ff9caf';context.shadowBlur=mote.radius*8;
    context.beginPath();context.arc(mote.x,mote.y,mote.radius,0,Math.PI*2);context.fill();
   }
   for(let i=sparks.length-1;i>=0;i--){
    const spark=sparks[i];spark.x+=spark.vx;spark.y+=spark.vy;spark.vx*=.985;spark.vy=spark.vy*.985+.008;spark.life--;
    if(spark.life<=0){sparks.splice(i,1);continue}
-   context.globalAlpha=spark.life/spark.maxLife;context.strokeStyle='rgba('+spark.color+',.95)';context.lineWidth=spark.radius;
-   context.shadowColor='rgba('+spark.color+',.9)';context.shadowBlur=10;
+   context.globalAlpha=spark.life/spark.maxLife;context.strokeStyle='rgba('+spark.color+',.98)';context.lineWidth=spark.radius;
+   context.shadowColor='rgba('+spark.color+',.95)';context.shadowBlur=14;
    context.beginPath();context.moveTo(spark.x,spark.y);context.lineTo(spark.x-spark.vx*3,spark.y-spark.vy*3);context.stroke();
   }
   context.globalAlpha=1;context.shadowBlur=0;
@@ -364,20 +364,23 @@ if(!scarletMotionPreference.matches){
   cursor.setAttribute('aria-hidden','true');
   cursor.innerHTML='<span class="cursor-orbit"></span><span class="cursor-core"></span><span class="cursor-sigil">✦</span>';
   document.body.appendChild(cursor);
+  let lastPointer=null;
   window.addEventListener('pointermove',(event)=>{
    if(event.pointerType!=='mouse'&&event.pointerType!=='pen')return;
-   cursor.style.setProperty('--cursor-x',event.clientX+'px');cursor.style.setProperty('--cursor-y',event.clientY+'px');cursor.classList.add('is-visible');
-   if(lastPointer&&Math.hypot(event.clientX-lastPointer.x,event.clientY-lastPointer.y)>10)burst(event.clientX,event.clientY,1);
+   cursor.style.setProperty('--cursor-x',event.clientX+'px');cursor.style.setProperty('--cursor-y',event.clientY+'px');cursor.classList.add('is-visible');document.body.classList.add('has-scarlet-cursor');
+   if(!scarletMotionPreference.matches&&lastPointer&&Math.hypot(event.clientX-lastPointer.x,event.clientY-lastPointer.y)>8)burst(event.clientX,event.clientY,2);
    lastPointer={x:event.clientX,y:event.clientY};
   },{passive:true});
-  window.addEventListener('pointerdown',(event)=>{
-   if(event.pointerType!=='mouse'&&event.pointerType!=='pen')return;
-   burst(event.clientX,event.clientY,14);cursor.classList.add('is-casting');
-   window.setTimeout(()=>cursor.classList.remove('is-casting'),520);
-  },{passive:true});
+  if(!scarletMotionPreference.matches){
+   window.addEventListener('pointerdown',(event)=>{
+    if(event.pointerType!=='mouse'&&event.pointerType!=='pen')return;
+    burst(event.clientX,event.clientY,18);cursor.classList.add('is-casting');
+    window.setTimeout(()=>cursor.classList.remove('is-casting'),520);
+   },{passive:true});
+  }
   document.addEventListener('pointerover',(event)=>{if(event.target.closest('a,button,[role="button"]'))cursor.classList.add('is-interactive')});
   document.addEventListener('pointerout',(event)=>{if(event.target.closest('a,button,[role="button"]')&&!event.relatedTarget?.closest?.('a,button,[role="button"]'))cursor.classList.remove('is-interactive')});
-  window.addEventListener('blur',()=>cursor.classList.remove('is-visible'));
+  window.addEventListener('blur',()=>{cursor.classList.remove('is-visible');document.body.classList.remove('has-scarlet-cursor')});
   window.addEventListener('focus',()=>{if(lastPointer)cursor.classList.add('is-visible')});
  }
 }
