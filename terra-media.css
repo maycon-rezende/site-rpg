@@ -132,13 +132,18 @@
 .ally-bond{max-width:850px;margin:2rem auto 0;padding:1.2rem 1.4rem;border-left:2px solid var(--gold);background:linear-gradient(100deg,rgba(215,183,101,.09),rgba(95,143,107,.06));text-align:center}
 .ally-bond .section-kicker{margin-bottom:.5rem}
 .ally-bond>p:last-child{margin:0;color:#d3d9ce;font:italic 500 1.08rem/1.7 'Cormorant Garamond',serif}
-.ally-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.2rem}
+.ally-gallery-heading{margin:2rem auto 0;text-align:center}
+.ally-gallery-heading .section-kicker{margin-bottom:.5rem}
+.ally-gallery-heading h3{margin:0;color:#f1e8cf;font:500 clamp(1.5rem,3vw,2.2rem) 'Cinzel',serif}
+.ally-gallery-heading h3 em{color:#d8c37f;font-weight:400}
+.ally-gallery-heading>p:last-child{margin:.5rem auto 0;color:#bdc8b9;font:italic 500 1rem 'Cormorant Garamond',serif}
+.ally-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.85rem;margin-top:1.2rem}
 .ally-memory{position:relative;min-width:0;aspect-ratio:16/9;margin:0;overflow:hidden;border:1px solid rgba(230,205,140,.28);background:#07100d}
 .ally-memory::after{content:'';position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(3,8,6,.82))}
 .ally-memory img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 28%;filter:brightness(.84) saturate(.88);transition:transform .7s,filter .5s}
 .ally-memory:hover img{transform:scale(1.035);filter:brightness(.98) saturate(1)}
 .ally-memory figcaption{position:absolute;z-index:1;right:1rem;bottom:.8rem;left:1rem;color:#f0e5c8;font:500 .53rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 2px 10px #000}
-@media(max-width:900px){.ally-dossier{grid-template-columns:minmax(190px,.72fr) minmax(0,1.28fr)}}
+@media(max-width:900px){.ally-dossier{grid-template-columns:minmax(190px,.72fr) minmax(0,1.28fr)}.ally-gallery{grid-template-columns:repeat(2,minmax(0,1fr)}}
 @media(max-width:620px){.hero-actions{gap:.25rem .9rem}.hero-secondary{margin-top:1rem}.ally-dossier{grid-template-columns:1fr}.ally-dossier .ally-image{height:clamp(340px,112vw,470px)}.ally-gallery{grid-template-columns:1fr}.ally-memory{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){.ally-memory img{transition:none}.ally-memory:hover img{transform:none}}
 
