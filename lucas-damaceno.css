@@ -98,3 +98,7 @@ nav, .hero, main, footer { position: relative; z-index: 1; }
  .hero h1{max-width:15ch;font-size:clamp(2.2rem,9vw,3.7rem)}
 }
 @media(prefers-reduced-motion:reduce){.hero h1{animation:none}}
+
+/* Cursor binário do Bitlord. */
+body{cursor:url("img-lucas/cursor-binary.svg") 4 3,auto}
+a,button,summary,[role="button"]{cursor:url("img-lucas/cursor-binary.svg") 4 3,pointer}
