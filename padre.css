@@ -1,0 +1,99 @@
+:root {
+  --accent: #c94655;
+  --accent2: #8e2638;
+  --line: rgba(201, 70, 85, .25);
+  --bg: #050506;
+  --panel: #0c090b;
+  --light: #eee7e4;
+  --muted: #b4a7a7;
+}
+body { --final-image: url('img-ordem/padre-antonio.svg'); }
+body::before {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(167, 40, 59, .18), transparent 36%),
+    radial-gradient(circle at 82% 70%, rgba(108, 26, 44, .16), transparent 37%);
+}
+.hero > img { object-position: center 34%; filter: saturate(.68) brightness(.62) contrast(1.1); }
+.hero::before {
+  background:
+    linear-gradient(180deg, rgba(2, 3, 4, .18) 8%, rgba(3, 4, 5, .25) 42%, #050506 98%),
+    linear-gradient(90deg, rgba(4, 3, 5, .64), transparent 42%, transparent 61%, rgba(4, 3, 5, .5));
+}
+.hero::after {
+  border-color: rgba(205, 61, 79, .2);
+  box-shadow: 0 0 76px rgba(150, 28, 48, .13), inset 0 0 55px rgba(150, 28, 48, .06);
+}
+.hero h1 { max-width: 1000px; margin-inline: auto; letter-spacing: .025em; }
+.hero h1 span { color: #e25c6b; }
+.padre-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; margin-top: 1.2rem; }
+.padre-tags span {
+  padding: .44rem .62rem;
+  border: 1px solid rgba(210, 72, 88, .35);
+  background: rgba(12, 5, 8, .64);
+  color: #edb7bd;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font: 500 .48rem/1.4 'JetBrains Mono', monospace;
+}
+.record-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.record-item {
+  padding: 1rem 1.05rem;
+  border: 1px solid rgba(201, 70, 85, .2);
+  background: linear-gradient(145deg, rgba(120, 32, 47, .09), rgba(4, 5, 7, .72));
+}
+.record-item span {
+  display: block;
+  margin-bottom: .3rem;
+  color: var(--accent);
+  font: 500 .52rem/1.5 'JetBrains Mono', monospace;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.record-item strong { color: #eee7e4; font: 500 1.1rem/1.3 'Cinzel', serif; }
+.padre-note {
+  padding: 1.2rem 1.3rem;
+  border: 1px solid rgba(201, 70, 85, .24);
+  background: radial-gradient(ellipse at 0 100%, rgba(148, 38, 54, .15), transparent 55%), rgba(9, 7, 9, .72);
+  box-shadow: inset 0 0 38px rgba(151, 31, 49, .08);
+}
+.padre-note span { color: var(--accent); font: 500 .54rem 'JetBrains Mono', monospace; letter-spacing: .17em; text-transform: uppercase; }
+.padre-note p { margin: .55rem 0 0; color: #ddd2d0; font-style: italic; }
+.padre-coin {
+  display: grid;
+  min-height: 290px;
+  place-items: center;
+  border: 1px solid rgba(201, 70, 85, .22);
+  background: radial-gradient(circle, rgba(141, 34, 53, .2), transparent 43%), #080709;
+}
+.padre-coin-mark {
+  display: grid;
+  width: 128px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgba(226, 150, 89, .56);
+  border-radius: 50%;
+  color: #dcb780;
+  font: 500 2.5rem 'Cinzel', serif;
+  box-shadow: 0 0 28px rgba(177, 61, 63, .24), inset 0 0 22px rgba(176, 117, 70, .13);
+  animation: coinPulse 4s ease-in-out infinite;
+}
+.profile-link { color: #f2dddd; }
+.final-dossier-link {
+  display: inline-flex;
+  margin-top: 1.3rem;
+  padding: .76rem .9rem;
+  border: 1px solid rgba(222, 79, 94, .48);
+  color: #ffd9dc;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: .13em;
+  font: 500 .55rem 'JetBrains Mono', monospace;
+}
+.final-dossier-link:hover, .final-dossier-link:focus-visible { background: rgba(153, 32, 47, .18); }
+@keyframes coinPulse { 50% { transform: rotate(8deg) scale(1.035); box-shadow: 0 0 42px rgba(198, 48, 67, .38), inset 0 0 26px rgba(176, 117, 70, .2); } }
+@media (max-width: 640px) {
+  .record-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: clamp(2.1rem, 10.5vw, 3.2rem); }
+  .padre-tags span { font-size: .43rem; }
+}
+@media (prefers-reduced-motion: reduce) { .padre-coin-mark { animation: none; } }

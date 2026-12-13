@@ -228,3 +228,146 @@ a { color: inherit; }
   .scroll-cue { bottom: .55rem; }
 }
 
+
+
+/* Presença paranormal ao longo de toda a realidade. */
+body {
+  background:
+    radial-gradient(ellipse at 9% 36%, rgba(107, 22, 34, .13), transparent 34rem),
+    radial-gradient(ellipse at 91% 75%, rgba(88, 20, 31, .12), transparent 38rem),
+    #050506;
+}
+body::before {
+  position: fixed;
+  z-index: 0;
+  inset: -24%;
+  content: "";
+  pointer-events: none;
+  opacity: .48;
+  background:
+    radial-gradient(ellipse at 16% 28%, rgba(135, 35, 48, .17), transparent 26%),
+    radial-gradient(ellipse at 79% 72%, rgba(117, 27, 45, .13), transparent 32%),
+    radial-gradient(ellipse at 52% 45%, rgba(44, 32, 39, .12), transparent 38%);
+  filter: blur(44px);
+  animation: paranormalFog 24s ease-in-out infinite alternate;
+}
+body::after {
+  position: fixed;
+  z-index: 9;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  opacity: .12;
+  background:
+    radial-gradient(ellipse at center, transparent 34%, rgba(0, 0, 0, .58) 100%),
+    repeating-linear-gradient(90deg, transparent 0 72px, rgba(217, 75, 91, .035) 73px, transparent 74px);
+  mix-blend-mode: screen;
+}
+.topbar, main, .site-footer { position: relative; z-index: 1; }
+.lore-section, .campaign-section { isolation: isolate; }
+.lore-section::after, .campaign-section::after {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  opacity: .65;
+  background:
+    radial-gradient(ellipse at 4% 42%, rgba(115, 29, 42, .15), transparent 38%),
+    radial-gradient(ellipse at 94% 78%, rgba(96, 24, 34, .12), transparent 33%);
+}
+.section-shell { position: relative; z-index: 1; }
+.lore-card, .organization-panel, .character-card {
+  box-shadow: 0 24px 76px rgba(0, 0, 0, .34), 0 0 32px rgba(137, 31, 45, .055);
+}
+.lore-card:hover, .character-card:hover {
+  border-color: rgba(239, 102, 113, .38);
+  box-shadow: 0 26px 82px rgba(0, 0, 0, .45), 0 0 38px rgba(151, 33, 47, .14);
+}
+.character-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.character-card-padre { border-color: rgba(190, 64, 77, .28); }
+.padre-portrait { background: #090608; }
+.padre-portrait > img { object-position: center 38%; filter: saturate(.77) brightness(.75) contrast(1.06); }
+.character-card-padre:hover .padre-portrait > img { filter: saturate(.95) brightness(.9) contrast(1.03); }
+.padre-seal {
+  position: absolute;
+  z-index: 3;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .42rem .58rem;
+  border: 1px solid rgba(239, 102, 113, .36);
+  background: rgba(13, 5, 8, .76);
+  color: rgba(247, 180, 184, .8);
+  letter-spacing: .16em;
+  font: 500 .44rem var(--mono);
+}
+.padre-seal b { color: var(--red-bright); font-size: .8rem; }
+.site-footer {
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(98, 25, 37, .13), transparent 50%),
+    #040405;
+}
+.paranormal-cursor {
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 0;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid rgba(239, 102, 113, .78);
+  border-radius: 50%;
+  color: #ff818b;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(-100px, -100px, 0);
+  transition: width .18s ease, height .18s ease, border-color .18s ease, background .18s ease, opacity .18s ease;
+  box-shadow: 0 0 14px rgba(239, 65, 85, .38), inset 0 0 10px rgba(239, 65, 85, .17);
+  backdrop-filter: blur(2px);
+}
+.paranormal-cursor::before, .paranormal-cursor::after {
+  position: absolute;
+  content: "";
+  background: rgba(255, 129, 139, .78);
+}
+.paranormal-cursor::before { width: 1px; height: 46px; }
+.paranormal-cursor::after { width: 46px; height: 1px; }
+.paranormal-cursor span {
+  position: relative;
+  z-index: 1;
+  color: #ffd6d9;
+  font: 500 13px/1 var(--serif);
+  text-shadow: 0 0 9px #ef6671;
+}
+.paranormal-cursor.is-visible { opacity: 1; }
+.paranormal-cursor.is-hovering {
+  width: 46px;
+  height: 46px;
+  border-color: #ffd0d4;
+  background: rgba(185, 43, 59, .14);
+}
+.paranormal-cursor.is-pressed { animation: cursorPulse .3s ease-out; }
+html.paranormal-cursor-active, html.paranormal-cursor-active * { cursor: none !important; }
+@keyframes paranormalFog {
+  to { transform: translate3d(2%, -1.5%, 0) scale(1.06); }
+}
+@keyframes cursorPulse {
+  50% { box-shadow: 0 0 28px rgba(255, 80, 98, .78), inset 0 0 15px rgba(255, 80, 98, .36); }
+}
+@media (max-width: 1100px) {
+  .character-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 820px) {
+  .character-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  body::after { opacity: .075; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before { animation: none; }
+  .paranormal-cursor.is-pressed { animation: none; }
+}
