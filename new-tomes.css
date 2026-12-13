@@ -4,3 +4,9 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important}.particles{display:none}}
 .spaced{margin-top:1rem}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.gallery figure{border:1px solid var(--line);background:rgba(5,10,14,.86);padding:.55rem;overflow:hidden}.gallery .gallery-main{grid-column:1/-1}.gallery img{display:block;width:100%;height:clamp(320px,52vw,680px);object-fit:cover;object-position:center}.gallery .gallery-main img{height:auto;max-height:720px}.gallery figcaption{padding:.7rem .25rem .15rem;color:var(--accent);font:500 .62rem 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:520px){.gallery{grid-template-columns:1fr}.gallery .gallery-main{grid-column:auto}.gallery img{height:auto;max-height:none}}
+
+/* Créditos de autoria dos personagens nos rodapés. */
+footer .owner-credit{display:block;width:fit-content;max-width:calc(100% - 2rem);margin:.9rem auto;color:var(--light);font:500 .62rem/1.7 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
+footer .owner-credit small{color:var(--muted);font:inherit}
+footer .owner-credit strong{color:var(--accent);font-weight:500}
+footer .owner-credit i{padding:0 .4rem;color:var(--muted);font-style:normal}
