@@ -121,3 +121,12 @@ body::before {
  .hero h1{max-width:15ch;font-size:clamp(2.2rem,9vw,3.7rem)}
 }
 @media(prefers-reduced-motion:reduce){.hero h1{animation:none}}
+
+/* Prayer cursor and ritual title glow. */
+body{cursor:url("img-ordem/cursor-terco.svg") 7 4,auto}
+a,button,summary,[role="button"]{cursor:url("img-ordem/cursor-terco.svg") 7 4,pointer}
+.hero h1{color:#f6e9e6;text-shadow:0 0 12px rgba(214,83,101,.3),0 0 32px rgba(146,26,47,.2);animation:padreNameAppear 1.2s ease-out both,padreNameGlow 4.8s 1.2s ease-in-out infinite alternate}
+.hero h1 span{color:#e25c6b;text-shadow:0 0 14px rgba(220,76,95,.32)}
+@keyframes padreNameAppear{0%{opacity:0;transform:translateY(13px);filter:blur(10px);letter-spacing:.1em}65%{opacity:1;filter:blur(0);letter-spacing:.015em}100%{opacity:1;transform:none;filter:none;letter-spacing:.015em}}
+@keyframes padreNameGlow{from{text-shadow:0 0 9px rgba(214,83,101,.22),0 0 19px rgba(146,26,47,.16)}to{text-shadow:0 0 17px rgba(231,103,120,.52),0 0 38px rgba(146,26,47,.36)}}
+@media(prefers-reduced-motion:reduce){.hero h1{animation:none}}
