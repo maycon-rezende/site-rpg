@@ -11,10 +11,14 @@ footer .owner-credit small{color:var(--muted);font:inherit}
 footer .owner-credit strong{color:var(--accent);font-weight:500}
 footer .owner-credit i{padding:0 .4rem;color:var(--muted);font-style:normal}
 
-.hero-with-video>.hero-video{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#020508}
-.hero-with-video>.hero-poster{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;object-position:center}
-.hero-with-video::before,.hero-with-video::after{pointer-events:none}
-.hero-with-video::before{z-index:1}
-.hero-with-video::after{z-index:2}
-.hero-with-video .hero-copy{position:relative;z-index:3}
-@media(prefers-reduced-motion:reduce){.hero-with-video>.hero-video{display:none}}
+.hero.hero-with-video{height:100svh;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:end;justify-items:stretch;gap:0;padding:calc(64px + 3vh) clamp(5vw,8vw,11vw) 5vh}
+.hero.hero-with-video>.hero-video{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#020508}
+.hero.hero-with-video>.hero-poster{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;object-position:center;margin:0;border:0;filter:none}
+.hero.hero-with-video::before,.hero.hero-with-video::after{pointer-events:none}
+.hero.hero-with-video::before{z-index:1}
+.hero.hero-with-video::after{z-index:2}
+.hero.hero-with-video .hero-copy{position:relative;z-index:3;grid-column:1;grid-row:1;width:min(100%,760px);margin:0;padding:0 0 1.5rem;text-align:left}
+.hero-video-continue{display:inline-flex;align-items:center;gap:.8rem;margin-top:1.25rem;padding:.7rem 1rem;border:1px solid var(--line);background:rgba(3,6,9,.68);color:var(--accent);text-decoration:none;text-transform:uppercase;letter-spacing:.13em;font:500 .62rem 'JetBrains Mono',monospace;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.hero-video-continue:hover,.hero-video-continue:focus-visible{background:rgba(3,6,9,.92);border-color:var(--accent);transform:translateY(-2px)}
+@media(max-width:800px){.hero.hero-with-video{height:100svh;min-height:100svh;padding:calc(64px + 3vh) 6vw 5vh}.hero.hero-with-video .hero-copy{width:min(100%,680px);margin:0}}
+@media(prefers-reduced-motion:reduce){.hero.hero-with-video>.hero-video{display:none}.hero-video-continue{transition:none}}
