@@ -130,3 +130,11 @@ a,button,summary,[role="button"]{cursor:url("img-ordem/cursor-terco.svg") 7 4,po
 @keyframes padreNameAppear{0%{opacity:0;transform:translateY(13px);filter:blur(10px);letter-spacing:.1em}65%{opacity:1;filter:blur(0);letter-spacing:.015em}100%{opacity:1;transform:none;filter:none;letter-spacing:.015em}}
 @keyframes padreNameGlow{from{text-shadow:0 0 9px rgba(214,83,101,.22),0 0 19px rgba(146,26,47,.16)}to{text-shadow:0 0 17px rgba(231,103,120,.52),0 0 38px rgba(146,26,47,.36)}}
 @media(prefers-reduced-motion:reduce){.hero h1{animation:none}}
+
+/* Linha do tempo da vida de Antônio. */
+.padre-history .timeline{gap:.8rem}
+.padre-history .event{border-left-color:rgba(226,92,107,.72);background:linear-gradient(120deg,rgba(112,24,42,.12),rgba(8,7,9,.72))}
+.padre-history .event h3{color:#f0d9d7}
+.padre-history .event p{color:#c6b8b8}
+.padre-history .event span{color:#e56c7a}
+@media(max-width:760px){.padre-history .timeline{gap:.65rem}}
