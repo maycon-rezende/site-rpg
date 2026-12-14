@@ -122,6 +122,12 @@ body::before {
 }
 @media(prefers-reduced-motion:reduce){.hero h1{animation:none}}
 
+.hero.hero-with-video>.hero-duel-image{position:absolute;top:13%;right:4%;left:auto;z-index:2;width:min(56vw,620px);height:min(56vw,620px);object-fit:cover;object-position:center;border:1px solid rgba(205,61,79,.48);border-radius:50%;box-shadow:0 0 44px rgba(150,28,48,.28),inset 0 0 36px rgba(3,4,5,.2);filter:brightness(.88) saturate(.9);pointer-events:none}
+.hero.hero-with-video::after{z-index:3}
+@media(max-width:800px){.hero.hero-with-video>.hero-duel-image{top:9%;right:50%;width:min(82vw,480px);height:min(82vw,480px);transform:translateX(50%)}}
+@media(max-width:520px){.hero.hero-with-video>.hero-duel-image{top:8%;width:min(76vw,380px);height:min(76vw,380px)}}
+
+
 /* Prayer cursor and ritual title glow. */
 body{cursor:url("img-ordem/cursor-terco.svg") 7 4,auto}
 a,button,summary,[role="button"]{cursor:url("img-ordem/cursor-terco.svg") 7 4,pointer}
@@ -130,6 +136,7 @@ a,button,summary,[role="button"]{cursor:url("img-ordem/cursor-terco.svg") 7 4,po
 @keyframes padreNameAppear{0%{opacity:0;transform:translateY(13px);filter:blur(10px);letter-spacing:.1em}65%{opacity:1;filter:blur(0);letter-spacing:.015em}100%{opacity:1;transform:none;filter:none;letter-spacing:.015em}}
 @keyframes padreNameGlow{from{text-shadow:0 0 9px rgba(214,83,101,.22),0 0 19px rgba(146,26,47,.16)}to{text-shadow:0 0 17px rgba(231,103,120,.52),0 0 38px rgba(146,26,47,.36)}}
 @media(prefers-reduced-motion:reduce){.hero h1{animation:none}}
+
 
 /* Linha do tempo da vida de Antônio. */
 .padre-history .timeline{gap:.8rem}
