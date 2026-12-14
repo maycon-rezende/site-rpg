@@ -20,11 +20,11 @@
 .xande-identity div{padding:.7rem .75rem;border-left:1px solid rgba(215,182,108,.45);background:linear-gradient(110deg,rgba(215,182,108,.06),transparent)}
 .xande-identity small{display:block;margin-bottom:.32rem;color:#89978f;font-size:.44rem;letter-spacing:.1em}
 .xande-identity strong{color:#e6e7df;font:500 .92rem/1.3 'Cormorant Garamond',Georgia,serif}
-.xande-art{position:relative;z-index:1;height:min(78svh,800px);min-height:560px;margin:0;padding:.55rem;border:1px solid rgba(215,182,108,.36);background:radial-gradient(ellipse at 50% 35%,rgba(119,91,184,.15),transparent 64%),#f0eee9;box-shadow:0 28px 90px rgba(0,0,0,.48),0 0 40px rgba(117,88,198,.09)}
+.xande-art{position:relative;z-index:1;height:min(78svh,800px);min-height:560px;margin:0;padding:.55rem;border:1px solid rgba(215,182,108,.36);background:radial-gradient(ellipse at 50% 35%,rgba(119,91,184,.15),transparent 64%),#06090d;box-shadow:0 28px 90px rgba(0,0,0,.48),0 0 40px rgba(117,88,198,.09)}
 .xande-art::before,.xande-art::after{position:absolute;z-index:2;content:'';pointer-events:none}
 .xande-art::before{inset:12px;border:1px solid rgba(6,18,14,.13)}
 .xande-art::after{right:-18px;bottom:8%;width:55%;height:1px;background:linear-gradient(90deg,transparent,var(--xande-violet),transparent);box-shadow:0 0 18px var(--xande-violet)}
-.xande-art img{display:block;width:100%;height:calc(100% - 30px);object-fit:contain;object-position:center;background:#f0eee9}
+.xande-art img{display:block;width:100%;height:calc(100% - 30px);object-fit:contain;object-position:center;background:#06090d}
 .xande-art figcaption{display:flex;height:30px;align-items:center;justify-content:center;gap:.45rem;color:#6f7b73;font-size:.43rem;letter-spacing:.12em}
 .xande-art figcaption i{color:#b389e8;font-style:normal}
 .xande-section{padding:clamp(64px,8vw,104px) 0;border-bottom:1px solid rgba(207,218,207,.15);scroll-margin-top:2rem}

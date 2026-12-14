@@ -28,7 +28,11 @@
   </nav>
 
   <header class="hero">
-    <img src="img-lucas/lucas-damaceno-hacker.jpg" alt="Lucas Damaceno, o Bitlord, investigando uma anomalia digital" fetchpriority="high">
+    <img class="hero-poster" src="img-lucas/lucas-damaceno-hacker.jpg" alt="" aria-hidden="true" fetchpriority="high">
+    <video class="hero-video" data-intro-video muted loop playsinline controls preload="metadata" poster="img-lucas/lucas-damaceno-hacker.jpg" aria-label="Abertura em vídeo de Lucas Damaceno">
+      <source src="video/damaceno.mp4" type="video/mp4">
+      Seu navegador não oferece suporte a vídeos HTML5.
+    </video>
     <div class="hero-copy">
       <span class="eyebrow">Tomo IV · Arquivo da campanha</span>
       <h1>Lucas Damaceno<span>“Bitlord” · Hacker e decifrador do paranormal</span></h1>
@@ -159,5 +163,11 @@
   </footer>
   <script src="lucas-binary.js" defer></script>
   <script src="new-tomes.js"></script>
+    <script>
+    const openingVideo = document.querySelector("[data-intro-video]");
+    if (openingVideo && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      openingVideo.play().catch(() => {});
+    }
+  </script>
 </body>
 </html>

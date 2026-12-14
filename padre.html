@@ -27,7 +27,11 @@
   </nav>
 
   <header class="hero">
-    <img src="img-ordem/padre-antonio-v1-portrait.png" alt="Retrato ilustrado de Padre Antônio na primeira versão, com cabelo preto cacheado, barba curta, roupa de padre e a moeda amaldiçoada" fetchpriority="high">
+    <img class="hero-poster" src="img-ordem/padre-antonio-v1-portrait.png" alt="" aria-hidden="true" fetchpriority="high">
+    <video class="hero-video" data-intro-video muted loop playsinline controls preload="metadata" poster="img-ordem/padre-antonio-v1-portrait.png" aria-label="Abertura em vídeo de Padre Antônio">
+      <source src="video/padre.mp4" type="video/mp4">
+      Seu navegador não oferece suporte a vídeos HTML5.
+    </video>
     <div class="hero-copy">
       <span class="eyebrow">Registro 003 · Dossiê da campanha</span>
       <h1>Pe. Antônio Garcia LaBrunetti<span>Ocultista · Cultista Arrependido · NEX 99%</span></h1>
@@ -168,5 +172,11 @@
     <a href="mundo-ordem.html#campanha">VOLTAR AO ARQUIVO DA CAMPANHA</a>
   </footer>
   <script src="new-tomes.js"></script>
+    <script>
+    const openingVideo = document.querySelector("[data-intro-video]");
+    if (openingVideo && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      openingVideo.play().catch(() => {});
+    }
+  </script>
 </body>
 </html>
